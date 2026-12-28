@@ -150,7 +150,7 @@ country_budget_share_percentiles <- function(country_code) {
       percentile = c("P20", "P50", "P80"),
       share = vapply(percentiles, function(probability) {
         weighted_empirical_quantile(
-          group_shares[, group_name], survey_weight, probability
+          group_shares[, group_name], expenditure_mass, probability
         )
       }, numeric(1L))
     )
@@ -212,10 +212,12 @@ figure_base <- file.path(
   paper_root, "fig", "fig_EA19_2022_hbs_basket_share_heterogeneity"
 )
 ggsave(paste0(figure_base, ".pdf"), plot, width = 8.2, height = 4.8, bg = "white")
-ggsave(
-  paste0(figure_base, ".png"), plot,
-  width = 8.2, height = 4.8, dpi = 300, bg = "white"
-)
+if (!identical(Sys.getenv("BUILD_MANUSCRIPT_ONLY"), "true")) {
+  ggsave(
+    paste0(figure_base, ".png"), plot,
+    width = 8.2, height = 4.8, dpi = 300, bg = "white"
+  )
+}
 fwrite(plot_data, paste0(figure_base, "_data.csv"))
 fwrite(country_percentiles, paste0(figure_base, "_country_data.csv"))
 message("Exported: ", figure_base, ".pdf")

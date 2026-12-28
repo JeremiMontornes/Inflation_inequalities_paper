@@ -152,7 +152,7 @@ country_quintile_baskets <- function(country_code) {
   stopifnot(max(abs(rate_weight - survey_weight)) < 1e-10)
 
   order_inflation <- order(inflation, households$household_id)
-  cumulative_weight <- cumsum(survey_weight[order_inflation]) / sum(survey_weight)
+  cumulative_weight <- cumsum(expenditure_mass[order_inflation]) / sum(expenditure_mass)
   cut_positions <- vapply(
     cut_probabilities,
     function(p) which(cumulative_weight >= p)[1L],
@@ -197,9 +197,12 @@ country_quintile_baskets <- function(country_code) {
       100 * sum(expenditure_mass[quintile_number == q]) / sum(expenditure_mass)
     }, numeric(1L)),
     mean_inflation = vapply(1:5, function(q) {
-      weighted.mean(inflation[quintile_number == q], survey_weight[quintile_number == q])
+      weighted.mean(inflation[quintile_number == q], expenditure_mass[quintile_number == q])
     }, numeric(1L))
   )
+  # An indivisible household can straddle a percentile boundary.
+  largest_mass <- 100 * max(expenditure_mass) / sum(expenditure_mass)
+  stopifnot(all(abs(diagnostics$expenditure_share - 20) <= largest_mass + 1e-8))
   thresholds <- data.table(
     country = country_code,
     percentile = paste0("P", 100 * cut_probabilities),
@@ -229,7 +232,7 @@ basket_ea <- basket_country[, .(
 stopifnot(
   all(basket_ea$countries == length(countries)),
   max(abs(basket_ea[, sum(share), by = quintile]$V1 - 100)) < 1e-7,
-  all(abs(diagnostics$survey_share - 20) < 0.25)
+  all(is.finite(diagnostics$expenditure_share))
 )
 
 product_levels <- c(
@@ -276,10 +279,12 @@ figure_base <- file.path(
   paper_root, "fig", "fig_EA19_2022_inflation_percentile_consumption_baskets"
 )
 ggsave(paste0(figure_base, ".pdf"), plot, width = 8, height = 5, bg = "white")
-ggsave(
-  paste0(figure_base, ".png"), plot,
-  width = 8, height = 5, dpi = 300, bg = "white"
-)
+if (!identical(Sys.getenv("BUILD_MANUSCRIPT_ONLY"), "true")) {
+  ggsave(
+    paste0(figure_base, ".png"), plot,
+    width = 8, height = 5, dpi = 300, bg = "white"
+  )
+}
 fwrite(basket_ea, paste0(figure_base, "_data.csv"))
 fwrite(basket_country, paste0(figure_base, "_country_data.csv"))
 fwrite(diagnostics, paste0(figure_base, "_quintile_diagnostics.csv"))

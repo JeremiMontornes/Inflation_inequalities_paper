@@ -223,10 +223,12 @@ figure_base <- file.path(
   paper_root, "fig", "fig_EA18_2022_residence_consumption_baskets"
 )
 ggsave(paste0(figure_base, ".pdf"), plot, width = 7.2, height = 5, bg = "white")
-ggsave(
-  paste0(figure_base, ".png"), plot,
-  width = 7.2, height = 5, dpi = 300, bg = "white"
-)
+if (!identical(Sys.getenv("BUILD_MANUSCRIPT_ONLY"), "true")) {
+  ggsave(
+    paste0(figure_base, ".png"), plot,
+    width = 7.2, height = 5, dpi = 300, bg = "white"
+  )
+}
 fwrite(basket_ea, paste0(figure_base, "_data.csv"))
 fwrite(basket_country, paste0(figure_base, "_country_data.csv"))
 fwrite(diagnostics, paste0(figure_base, "_diagnostics.csv"))

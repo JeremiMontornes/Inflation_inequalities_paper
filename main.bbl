@@ -1,12 +1,6 @@
-\begin{thebibliography}{28}
+\begin{thebibliography}{24}
 \newcommand{\enquote}[1]{``#1''}
 \expandafter\ifx\csname natexlab\endcsname\relax\def\natexlab#1{#1}\fi
-
-\bibitem[\protect\citeauthoryear{Accardo, Herbert, Jude, and Penalver}{Accardo
-  et~al.}{2023}]{accardo2023measuring}
-\textsc{Accardo, A., S.~Herbert, C.~Jude, and A.~Penalver} (2023):
-  \enquote{Measuring and Comparing Consumption Inequality between France and
-  the United States,} \emph{Banque de France Working Paper No. 904}.
 
 \bibitem[\protect\citeauthoryear{Amores, Basso, Bischl, De~Agostini, De~Poli,
   Dicarlo, Flevotomou, Freier, Maier, Garcia-Miralles, Pidkuyko, Ricci, and
@@ -41,11 +35,6 @@
 \textsc{Bacharach, M.} (1965): \enquote{Estimating Nonnegative Matrices from
   Marginal Data,} \emph{International Economic Review}, 6, 294--310.
 
-\bibitem[\protect\citeauthoryear{Bobasu, Di~Nino, and Osbat}{Bobasu
-  et~al.}{2023}]{bobasu2023impact}
-\textsc{Bobasu, A., V.~Di~Nino, and C.~Osbat} (2023): \enquote{The impact of
-  the recent inflation surge across households,} \emph{ECB Economic Bulletin}.
-
 \bibitem[\protect\citeauthoryear{Bonnet, Fize, Loisel, and Wilner}{Bonnet
   et~al.}{2025}]{bonnet2025compensating}
 \textsc{Bonnet, O., {\'E}.~Fize, T.~Loisel, and L.~Wilner} (2025):
@@ -53,11 +42,11 @@
   transfers?} \emph{Journal of Environmental Economics and Management}, 129,
   103079.
 
-\bibitem[\protect\citeauthoryear{Charalampakis, Fagandini, Henkel, and
-  Osbat}{Charalampakis et~al.}{2022}]{charalampakis2022impact}
-\textsc{Charalampakis, E., B.~Fagandini, L.~Henkel, and C.~Osbat} (2022):
-  \enquote{The impact of the recent rise in inflation on low-income
-  households,} \emph{ECB Economic Bulletin}.
+\bibitem[\protect\citeauthoryear{Chen, Levell, and O'Connell}{Chen
+  et~al.}{2026}]{chen2026COLI}
+\textsc{Chen, T., P.~Levell, and M.~O'Connell} (2026): \enquote{Measuring cost
+  of living inequality during an inflation surge,} \emph{Review of Economic
+  Studies}.
 
 \bibitem[\protect\citeauthoryear{Claeys, Guetta-Jeanrenaud, McCaffrey, and
   Welslau}{Claeys et~al.}{2022}]{claeys2022inflation}
@@ -70,12 +59,6 @@
 \textsc{Dao, M.~C., A.~Dizioli, C.~Jackson, P.-O. Gourinchas, and D.~Leigh}
   (2023): \emph{Unconventional fiscal policy in times of high inflation},
   International Monetary Fund WP/23/178.
-
-\bibitem[\protect\citeauthoryear{Dertwinkel-Kalt and Wey}{Dertwinkel-Kalt and
-  Wey}{2025}]{dertwinkelkalt2025energy}
-\textsc{Dertwinkel-Kalt, M. and C.~Wey} (2025): \enquote{Why {``Energy Price
-  Brakes''} Encourage Moral Hazard, Raise Energy Prices, and Reinforce Energy
-  Savings,} \emph{The RAND Journal of Economics}, 56, 129--144.
 
 \bibitem[\protect\citeauthoryear{Donatiello, D'Orazio, Frattarola, and
   Spaziani}{Donatiello et~al.}{2022}]{donatiello2022joint}
@@ -97,12 +80,6 @@
   degree of targeting,} \emph{Economic Bulletin - Banco de Espa{\~n}a},
   2023/Q1.
 
-\bibitem[\protect\citeauthoryear{Gautier and Montornes}{Gautier and
-  Montornes}{2024}]{gautier2024effects}
-\textsc{Gautier, E. and J.~Montornes} (2024): \enquote{The Heterogeneous
-  Effects of Inflation in France and in the Eurozone,} \emph{Revue
-  d'{\'E}conomie Financi{\`e}re}, 153, 193--211.
-
 \bibitem[\protect\citeauthoryear{Hemmerl{\'e}, Sunel, D'Arcangelo, Kruse,
   Haugh, Pina, Pisu, Castle, and Sarcina}{Hemmerl{\'e}
   et~al.}{2023}]{hemmerle2023aiming}
@@ -116,9 +93,14 @@
 \textsc{Hobijn, B. and D.~Lagakos} (2005): \enquote{Inflation inequality in the
   United States,} \emph{Review of Income and Wealth}, 51, 581--606.
 
+\bibitem[\protect\citeauthoryear{Jaravel}{Jaravel}{2021}]{jaravel2021inflation}
+\textsc{Jaravel, X.} (2021): \enquote{Inflation inequality: Measurement,
+  causes, and policy implications,} \emph{Annual Review of Economics}, 13,
+  599--629.
+
 \bibitem[\protect\citeauthoryear{Jaravel}{Jaravel}{2024}]{jaravel2024distributional}
-\textsc{Jaravel, X.} (2024): \enquote{Distributional Consumer Price Indices,}
-  \emph{CEPR Discussion Paper No. 19802}.
+---\hspace{-.1pt}---\hspace{-.1pt}--- (2024): \enquote{Distributional Consumer
+  Price Indices,} \emph{CEPR Discussion Paper No. 19802}.
 
 \bibitem[\protect\citeauthoryear{Kaplan and Schulhofer-Wohl}{Kaplan and
   Schulhofer-Wohl}{2017}]{kaplan2017inflation}
@@ -131,18 +113,6 @@
   Inflation across Households Grouped by Equivalized Income,} \emph{Monthly
   Labor Review}.
 
-\bibitem[\protect\citeauthoryear{Krebs and Weber}{Krebs and
-  Weber}{2024}]{krebs2024pricecontrols}
-\textsc{Krebs, T. and I.~Weber} (2024): \enquote{Can Price Controls Be Optimal?
-  The Economics of the Energy Shock in {Germany},} IZA Discussion Paper 17043,
-  IZA Institute of Labor Economics.
-
-\bibitem[\protect\citeauthoryear{Levell, O'Connell, and Smith}{Levell
-  et~al.}{2026}]{levell2026welfare}
-\textsc{Levell, P., M.~O'Connell, and K.~Smith} (2026): \enquote{The Welfare
-  Effects of Price Shocks and Household Relief Packages: Evidence from an
-  Energy Crisis,} Working paper, March.
-
 \bibitem[\protect\citeauthoryear{O'Flaherty}{O'Flaherty}{2026{\natexlab{a}}}]{oflaherty2026lookwithin}
 \textsc{O'Flaherty, K.} (2026{\natexlab{a}}): \enquote{Look Within: Demographic
   Grouping Masks Inflation Inequality,} \emph{AEA Papers and Proceedings}, 116,
@@ -154,16 +124,23 @@
   Heterogeneity,} Finance and Economics Discussion Series 2026-001, Board of
   Governors of the Federal Reserve System.
 
+\bibitem[\protect\citeauthoryear{Olivi, Sterk, and Xhani}{Olivi
+  et~al.}{2026{\natexlab{a}}}]{OSX2026_aer}
+\textsc{Olivi, A., V.~Sterk, and D.~Xhani} (2026{\natexlab{a}}):
+  \enquote{Optimal Monetary Policy during a Cost-of-Living Crisis,}
+  \emph{American Economic Review}.
+
+\bibitem[\protect\citeauthoryear{Olivi, Sterk, and Xhani}{Olivi
+  et~al.}{2026{\natexlab{b}}}]{OliviJaravel2026}
+---\hspace{-.1pt}---\hspace{-.1pt}--- (2026{\natexlab{b}}): \enquote{Prices,
+  Non-homotheticities, and Optimal Taxation,} mimeo, LSE.
+
 \bibitem[\protect\citeauthoryear{Pallotti, Paz-Pardo, Slacalek, Tristani, and
   Violante}{Pallotti et~al.}{2024}]{pallotti2024bears}
 \textsc{Pallotti, F., G.~Paz-Pardo, J.~Slacalek, O.~Tristani, and G.~L.
   Violante} (2024): \enquote{Who bears the costs of inflation? Euro area
   households and the 2021--2023 shock,} \emph{Journal of Monetary Economics},
   103671.
-
-\bibitem[\protect\citeauthoryear{Sangani}{Sangani}{2026}]{sangani2026cheapflation}
-\textsc{Sangani, K.} (2026): \enquote{Cheapflation Cycles,} NBER Working Paper
-  35235, National Bureau of Economic Research.
 
 \bibitem[\protect\citeauthoryear{Sgaravatti, Tagliapietra, Trasi, and
   Zachmann}{Sgaravatti et~al.}{2021}]{sgaravatti2021national}
