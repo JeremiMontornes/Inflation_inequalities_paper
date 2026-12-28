@@ -280,7 +280,7 @@ We also construct price indices for groups of households defined by income, age,
 %\subsubsection*{National and Euro-Area Aggregation}
 
 %We use two aggregation procedures for two distinct objects. First, the distributional bands in Figure~\ref{fig:hbs_monthly_inflation_percentiles} summarize national household-inflation distributions. 
-We can then aggregate household inflation measures to check that our household weight structure is consistent with euro area HICP. Aggregate household price indices require aggregation of December-relative price links before chaining. Let $q_{c,y}$ denote the annual non-rent HICP country expenditure weight after normalizing over the included countries, so $\sum_c q_{c,y}=1$. The household aggregate index is obtained as follows:
+We can then aggregate household price indices to check that our household weights are consistent with the euro-area HICP. Let $a_{ic}$ denote the HBS survey weight of household $i$ in country $c$. This weight measures how many households in the national population that sampled household represents. Let $E_{ic,y}$ denote its expenditure on the matched non-rent products. The product $a_{ic}E_{ic,y}$ measures the total matched expenditure represented by the sampled household. We use these expenditure weights to aggregate household December-relative price links within each country. To obtain the annual non-rent country weights $q_{c,y}$, we multiply each published country weight by the share of the national HICP basket excluding actual rents and normalize the adjusted weights to sum to one over the countries in the sample. We then average national links and chain the result to obtain
 \begin{equation}
 \begin{aligned}
 P_{c,y,m}
@@ -291,27 +291,11 @@ P_{y,m}&=\sum_c q_{c,y}P_{c,y,m},
 \label{eq:euro-area-chain-aggregation}
 \end{equation}
 
-For distributional statistics, let \(a_{ic}\) be the HBS survey weight and \(E_{ic,y}\) the expenditure retained on the matched non-rent support. We use the same national expenditure weights as in equation~\eqref{eq:euro-area-chain-aggregation}. Let \(W_{c,y}\) be the published all-items country weight, \(\rho^{\mathrm{rent}}_{c,y}\) the actual-rent share of the national HICP basket, and \(\mathcal C\) the set of countries in the relevant sample. The non-rent country weight \(q_{c,y}\), the household rate \(\pi_{ic,y,m}\), and its expenditure-weighted mean \(\bar\pi^{\mathrm{exp}}_{y,m}\) are
-\begin{equation}
-\begin{aligned}
-q_{c,y}
-&=\frac{W_{c,y}(1-\rho^{\mathrm{rent}}_{c,y})}
-{\sum_{k\in\mathcal C}W_{k,y}(1-\rho^{\mathrm{rent}}_{k,y})},\\
-\pi_{ic,y,m}
-&=100\left(\frac{I_{ic,y,m}}{I_{ic,y-1,m}}-1\right),\\
-\bar\pi^{\mathrm{exp}}_{y,m}
-&=\sum_{c\in\mathcal C}q_{c,y}
-\frac{\sum_i a_{ic}E_{ic,y}\pi_{ic,y,m}}{\sum_i a_{ic}E_{ic,y}}.
-\end{aligned}
-\label{eq:expenditure-weighted-household-inflation}
-\end{equation}
-We also use \(a_{ic}E_{ic,y}\) for national inflation percentiles, group means, and variance decompositions. An inflation percentile locates a share of expenditure in the distribution of household inflation rates. Income quintiles remain defined using HBS survey weights alone, so the ranking still refers to the distribution of households by income.
-
-The same sequence applies when we compute household group indices using group-specific expenditures. Averaging household inflation rates directly does not lead to this annual chain aggregation. %All baseline inflation results exclude actual and imputed rents. Official headline series and the explicitly identified rent-sensitivity and validation exercises retain their stated comparison coverage.
+The same sequence applies when we compute household group indices using group-specific expenditures.
 
 
 
-Figure~\ref{fig:fr-validation-level} compares the expenditure-weighted mean of household inflation rates with the Eurostat benchmark over the same 19 countries and excluding rents. The two series closely track each other over the sample.
+Figure~\ref{fig:fr-validation-level} compares inflation from the chained micro aggregate in equation~\eqref{eq:euro-area-chain-aggregation} with a benchmark reconstructed from Eurostat data for the same 19 countries, excluding rents. The two series closely track each other over the sample.
 
 \clearpage
 \begin{figure}[H]
@@ -320,19 +304,24 @@ Figure~\ref{fig:fr-validation-level} compares the expenditure-weighted mean of h
 \label{fig:fr-validation-level}
 \includegraphics[width=\textwidth]{fig/fig_HBS_micro_macro_matched_19_countries.pdf}
 \captionsetup{font=footnotesize,format=hang,singlelinecheck=false,justification=justified}
-\caption*{Notes: All series cover the same 19 countries; Portugal is excluded. The household mean first constructs each household's chained index as in equation~\eqref{eq:household-within-year-price-index}, calculates year-on-year inflation, and averages rates nationally using survey-weighted matched expenditure and across countries using non-rent HICP expenditure weights. The household mean is the Figure~\ref{fig:hbs_monthly_inflation_percentiles} series.\\
+\caption*{Notes: Both series cover the same 19 countries and exclude rents. Portugal is excluded. The micro aggregate averages household price relatives to the preceding December using survey-weighted matched expenditure within countries and annual non-rent HICP expenditure weights across countries. It chains the aggregate links as in equation~\eqref{eq:euro-area-chain-aggregation} and then computes year-on-year inflation. The benchmark uses published Eurostat all-items and rent indices and weights to reconstruct non-rent national links and aggregates them using the same country weights.\\
 Sources: HBS microdata, Eurostat HICP, authors' calculations.}
 \end{figure}
 
 
-Our paper focuses on the dispersion of inflation across households over time. To  
-compute statistics documenting this dispersion at the euro area level, we first compute moments of the inflation distribution obtained within each country: the mean and the 10th, 20th, 80th, and 90th empirical percentiles of the distribution of household-level year-on-year inflation. We then aggregate the results obtained at the country level using Eurostat's annual HICP country expenditure weights. For a national statistic $s_{c,y,m}$, the reported series is
+Our paper focuses on the dispersion of inflation across households over time. To compute statistics documenting this dispersion at the euro-area level, we first compute the mean and the 10th, 20th, 80th, and 90th empirical percentiles of household-level year-on-year inflation within each country. We calculate each household's year-on-year inflation as the percentage change in its price index from the same month of the previous year. We use $a_{ic}E_{ic,y}$ for these national statistics as well as for group means and variance decompositions. The inflation percentiles therefore refer to shares of expenditure, while national income quintiles use survey weights $a_{ic}$ alone and refer to shares of households.
+
+We then aggregate the national statistics using the same annual non-rent HICP country expenditure weights as in equation~\eqref{eq:euro-area-chain-aggregation}. For a national statistic $s_{c,y,m}$, the reported series is
 \begin{equation}
 s_{y,m}=\sum_{c\in\mathcal C}q_{c,y}s_{c,y,m},
+\qquad
+q_{c,y}=\frac{W_{c,y}(1-\rho^{\mathrm{rent}}_{c,y})}
+{\sum_{k\in\mathcal C}W_{k,y}(1-\rho^{\mathrm{rent}}_{k,y})},
 \label{eq:national-statistic-aggregation}
 \end{equation}
-with \(q_{c,y}\) defined in equation~\eqref{eq:expenditure-weighted-household-inflation}. The bands average national expenditure-weighted percentile endpoints. They do not represent percentiles of a pooled euro-area distribution.
-The expenditure-weighted mean in Figure~\ref{fig:fr-validation-level} uses the same national and country weights as the dispersion statistics.
+where $W_{c,y}$ is the published all-items HICP country weight, $\rho^{\mathrm{rent}}_{c,y}$ is the actual-rent share of the national HICP basket, and $\mathcal C$ is the fixed country sample.
+
+The bands in Figure~\ref{fig:hbs_monthly_inflation_percentiles} average percentile endpoints computed separately within each country. The solid line averages national means of the same household inflation rates using equation~\eqref{eq:national-statistic-aggregation}. This mean can differ from the inflation rate of the chained micro aggregate in Figure~\ref{fig:fr-validation-level}, which averages December-relative price links before computing inflation.
 
 
 
@@ -938,8 +927,9 @@ Sources: HBS 2020 microdata, Eurostat, authors' calculations.}
 
 We use the RAS (Row and Column Adjustment Scaling) algorithm. RAS is a bi-proportional matrix
 scaling method that alternately rescales rows and columns until the required marginal totals are
-matched \citep{bacharach1965estimating}. In our setting, we combine official HICP item weights with
-the relative HBS expenditure profile of each household group.
+matched \citep{bacharach1965estimating}. We apply this method separately in each country and HICP
+weight year. In the group derivation below, we suppress the country index $c$, so $\omega_{j,g,y}$
+denotes the group weight $\omega_{j,g,c,y}$ in Section~1.2.
 
 We distinguish three objects: the HICP product shares, the aggregate product-by-group expenditure
 mass calibrated by RAS, and the resulting within-group baskets. First, let $s_{g,y}$ denote the
@@ -1024,11 +1014,11 @@ M^{(t)}_{j,g,y}
 \frac{
 \bar{\omega}^{\mathrm{HICP}}_{j,y}
 }{
-\sum_h \widetilde{M}^{(t)}_{j,h,y}
+\sum_{g'} \widetilde{M}^{(t)}_{j,g',y}
 }.
 \end{equation}
-We iterate these two steps by weight year until the maximum absolute row or column marginal error is
-below $10^{-10}$, with a maximum of 1,000 iterations.
+For group baskets, we iterate these two steps until the maximum absolute marginal error on the
+percentage scale is below $10^{-10}$, with a maximum of 1,000 iterations.
 
 The calibrated matrix $M$ is a joint expenditure distribution. The group-specific HICP basket is
 the corresponding conditional product distribution within group $g$:
@@ -1054,9 +1044,28 @@ When reported as percentages, the group-specific weights are $100\omega_{j,g,y}$
 to 100 within every household group. This rescaling leaves the RAS constraints and the resulting
 price indices unchanged.
 
-This preserves the relative information contained in the HBS expenditure profiles while making the
-aggregate of the household-group baskets consistent with the published HICP weighting structure, up
-to residual differences induced by product coverage and COICOP matching.
+\paragraph{Household-level calibration.}
+For the household indices, each row corresponds to a household $i$ in the retained sample
+$\mathcal I_c$ of country $c$. Its share of survey-weighted matched non-rent expenditure is
+\[
+s_{ic,y}=\frac{a_{ic}E_{ic,y}}{\sum_{h\in\mathcal I_c}a_{hc}E_{hc,y}}.
+\]
+The product targets $\bar\omega^{\mathrm{HICP}}_{j,c,y}$ are the HICP weights normalized over the same matched non-rent product set
+$\mathcal J_{c,y}^{\mathrm M}$. Let $M_{j,ic,y}$ denote the calibrated share of national expenditure
+assigned to product $j$ and household $i$. Dividing by the household row target yields the basket
+weight $\omega_{j,ic,y}=M_{j,ic,y}/s_{ic,y}$ used in equation~\eqref{eq:household-within-year-price-index}.
+This is the weight denoted by $\omega^h_{j,y}$ in Section~1.1 when $h$ refers to household $i$ in
+country $c$. The product-margin constraint implies that
+\[
+\sum_{i\in\mathcal I_c}s_{ic,y}\omega_{j,ic,y}
+=\sum_{i\in\mathcal I_c}M_{j,ic,y}
+=\bar\omega^{\mathrm{HICP}}_{j,c,y}.
+\]
+Thus the same household expenditure shares that enter equation~\eqref{eq:euro-area-chain-aggregation}
+recover the normalized national HICP weights on the matched non-rent support. For household
+baskets, the implementation allows up to 10,000 iterations. It requires a maximum absolute
+marginal error below $10^{-10}$ on the percentage scale and checks that every household basket
+sums to one within $10^{-7}$.
 
 The all-items reference exercise in Table~\ref{tab:de-normalization-validation} compares the two weights for Germany at COICOP digit 3
 over the period beginning in 2019. The RAS
@@ -1188,7 +1197,7 @@ in the series since 2000.
 \includegraphics[width=0.76\textwidth,height=0.27\textheight,keepaspectratio]{fig/fig_EA20_2000_2026_income_price_index_Q1_Q5_base2000.png}
 \vspace{3pt}
 \captionsetup{font=footnotesize, format=hang, singlelinecheck=false, justification=justified}
-\caption*{Notes: This figure shows monthly price indices for the first and fifth income quintiles in the euro area, January 2000 to July 2026. Indices are rebased to 2000 = 100.\\
+\caption*{Notes: This figure shows monthly price indices for the first and fifth income quintiles in the euro area, January 2000 to December 2025. Indices are rebased to 2000 = 100.\\
 Sources: Eurostat HICP, HBS, authors' calculations.}
 \end{figure}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
