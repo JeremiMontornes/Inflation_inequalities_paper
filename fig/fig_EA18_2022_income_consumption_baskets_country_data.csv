@@ -1,451 +1,451 @@
 country,country_weight,income_quintile,product_group,share
-AT,0.0399444976546575,First quintile,Food products,22.6447148066816
-AT,0.0399444976546575,First quintile,Non-energy industrial goods,23.9117868999759
-AT,0.0399444976546575,First quintile,Services,39.7736869359828
-AT,0.0399444976546575,First quintile,Housing energy,7.26851731591306
-AT,0.0399444976546575,First quintile,Motor fuels and vehicle operation,6.40129403851126
-AT,0.0399444976546575,Second quintile,Food products,20.1683951099436
-AT,0.0399444976546575,Second quintile,Non-energy industrial goods,24.5292749761942
-AT,0.0399444976546575,Second quintile,Services,40.233108444564
-AT,0.0399444976546575,Second quintile,Housing energy,6.60751586301001
-AT,0.0399444976546575,Second quintile,Motor fuels and vehicle operation,8.461705604801
-AT,0.0399444976546575,Third quintile,Food products,19.9390660697947
-AT,0.0399444976546575,Third quintile,Non-energy industrial goods,26.8693412343137
-AT,0.0399444976546575,Third quintile,Services,38.8110848273804
-AT,0.0399444976546575,Third quintile,Housing energy,5.63373361511848
-AT,0.0399444976546575,Third quintile,Motor fuels and vehicle operation,8.74677425164536
-AT,0.0399444976546575,Fourth quintile,Food products,17.6335633612607
-AT,0.0399444976546575,Fourth quintile,Non-energy industrial goods,29.4225694737207
-AT,0.0399444976546575,Fourth quintile,Services,38.3085361598233
-AT,0.0399444976546575,Fourth quintile,Housing energy,5.03234739377105
-AT,0.0399444976546575,Fourth quintile,Motor fuels and vehicle operation,9.60298361041779
-AT,0.0399444976546575,Fifth quintile,Food products,15.7644276326685
-AT,0.0399444976546575,Fifth quintile,Non-energy industrial goods,30.2827486836348
-AT,0.0399444976546575,Fifth quintile,Services,40.4172395345278
-AT,0.0399444976546575,Fifth quintile,Housing energy,4.36425836792036
-AT,0.0399444976546575,Fifth quintile,Motor fuels and vehicle operation,9.17132578457304
-BE,0.0496574080895896,First quintile,Food products,26.4599088220472
-BE,0.0496574080895896,First quintile,Non-energy industrial goods,19.4247006221721
-BE,0.0496574080895896,First quintile,Services,37.5089359494233
-BE,0.0496574080895896,First quintile,Housing energy,10.8014982153373
-BE,0.0496574080895896,First quintile,Motor fuels and vehicle operation,5.80495639252948
-BE,0.0496574080895896,Second quintile,Food products,26.2849296134252
-BE,0.0496574080895896,Second quintile,Non-energy industrial goods,22.3203101453801
-BE,0.0496574080895896,Second quintile,Services,33.5835548912273
-BE,0.0496574080895896,Second quintile,Housing energy,9.98445214176071
-BE,0.0496574080895896,Second quintile,Motor fuels and vehicle operation,7.82675320785215
-BE,0.0496574080895896,Third quintile,Food products,24.9248969348713
-BE,0.0496574080895896,Third quintile,Non-energy industrial goods,24.2252331128871
-BE,0.0496574080895896,Third quintile,Services,34.8317694358402
-BE,0.0496574080895896,Third quintile,Housing energy,9.08758485392966
-BE,0.0496574080895896,Third quintile,Motor fuels and vehicle operation,6.9305156630845
-BE,0.0496574080895896,Fourth quintile,Food products,23.5132719156886
-BE,0.0496574080895896,Fourth quintile,Non-energy industrial goods,28.4748419147598
-BE,0.0496574080895896,Fourth quintile,Services,32.7373231442112
-BE,0.0496574080895896,Fourth quintile,Housing energy,7.60121049521125
-BE,0.0496574080895896,Fourth quintile,Motor fuels and vehicle operation,7.67335252971385
-BE,0.0496574080895896,Fifth quintile,Food products,22.1623018964775
-BE,0.0496574080895896,Fifth quintile,Non-energy industrial goods,28.855630946276
-BE,0.0496574080895896,Fifth quintile,Services,36.1978247983063
-BE,0.0496574080895896,Fifth quintile,Housing energy,6.3577550195185
-BE,0.0496574080895896,Fifth quintile,Motor fuels and vehicle operation,6.42648733901748
-CY,0.00271372086740834,First quintile,Food products,36.998752956572
-CY,0.00271372086740834,First quintile,Non-energy industrial goods,14.6998435258054
-CY,0.00271372086740834,First quintile,Services,33.1463835642355
-CY,0.00271372086740834,First quintile,Housing energy,5.95346673076841
-CY,0.00271372086740834,First quintile,Motor fuels and vehicle operation,9.20155322259509
-CY,0.00271372086740834,Second quintile,Food products,31.0859421907091
-CY,0.00271372086740834,Second quintile,Non-energy industrial goods,17.0043617648163
-CY,0.00271372086740834,Second quintile,Services,36.964964749049
-CY,0.00271372086740834,Second quintile,Housing energy,5.29921417177844
-CY,0.00271372086740834,Second quintile,Motor fuels and vehicle operation,9.64551712335881
-CY,0.00271372086740834,Third quintile,Food products,24.5666411288678
-CY,0.00271372086740834,Third quintile,Non-energy industrial goods,19.706994886636
-CY,0.00271372086740834,Third quintile,Services,41.7187315083797
-CY,0.00271372086740834,Third quintile,Housing energy,4.49912373972622
-CY,0.00271372086740834,Third quintile,Motor fuels and vehicle operation,9.50850873649462
-CY,0.00271372086740834,Fourth quintile,Food products,19.9993361505618
-CY,0.00271372086740834,Fourth quintile,Non-energy industrial goods,21.3321871995319
-CY,0.00271372086740834,Fourth quintile,Services,46.2259399216277
-CY,0.00271372086740834,Fourth quintile,Housing energy,3.9569547119252
-CY,0.00271372086740834,Fourth quintile,Motor fuels and vehicle operation,8.48558201635225
-CY,0.00271372086740834,Fifth quintile,Food products,14.5910443888717
-CY,0.00271372086740834,Fifth quintile,Non-energy industrial goods,22.0409093293183
-CY,0.00271372086740834,Fifth quintile,Services,53.0799439270585
-CY,0.00271372086740834,Fifth quintile,Housing energy,3.54519396237678
-CY,0.00271372086740834,Fifth quintile,Motor fuels and vehicle operation,6.74290839242477
-DE,0.344888135759719,First quintile,Food products,25.4177379279101
-DE,0.344888135759719,First quintile,Non-energy industrial goods,19.7738458079913
-DE,0.344888135759719,First quintile,Services,35.0791081021131
-DE,0.344888135759719,First quintile,Housing energy,13.5509092907968
-DE,0.344888135759719,First quintile,Motor fuels and vehicle operation,6.17839887302843
-DE,0.344888135759719,Second quintile,Food products,22.3349398412615
-DE,0.344888135759719,Second quintile,Non-energy industrial goods,22.2175802437228
-DE,0.344888135759719,Second quintile,Services,35.3433748352767
-DE,0.344888135759719,Second quintile,Housing energy,11.4196938933908
-DE,0.344888135759719,Second quintile,Motor fuels and vehicle operation,8.68441118791897
-DE,0.344888135759719,Third quintile,Food products,20.7146824400736
-DE,0.344888135759719,Third quintile,Non-energy industrial goods,25.0426295102569
-DE,0.344888135759719,Third quintile,Services,34.6399208999283
-DE,0.344888135759719,Third quintile,Housing energy,10.116033280352
-DE,0.344888135759719,Third quintile,Motor fuels and vehicle operation,9.48673386897213
-DE,0.344888135759719,Fourth quintile,Food products,19.588983183984
-DE,0.344888135759719,Fourth quintile,Non-energy industrial goods,25.9147553614233
-DE,0.344888135759719,Fourth quintile,Services,35.6089148181341
-DE,0.344888135759719,Fourth quintile,Housing energy,8.8560976638974
-DE,0.344888135759719,Fourth quintile,Motor fuels and vehicle operation,10.0312489739503
-DE,0.344888135759719,Fifth quintile,Food products,16.409778540767
-DE,0.344888135759719,Fifth quintile,Non-energy industrial goods,30.1988251938787
-DE,0.344888135759719,Fifth quintile,Services,35.9787833400433
-DE,0.344888135759719,Fifth quintile,Housing energy,6.81940151532267
-DE,0.344888135759719,Fifth quintile,Motor fuels and vehicle operation,10.5932114082819
-EE,0.00306981998575604,First quintile,Food products,33.0688434962408
-EE,0.00306981998575604,First quintile,Non-energy industrial goods,20.2849704241668
-EE,0.00306981998575604,First quintile,Services,24.2659751079324
-EE,0.00306981998575604,First quintile,Housing energy,16.9180323738483
-EE,0.00306981998575604,First quintile,Motor fuels and vehicle operation,5.46217859842321
-EE,0.00306981998575604,Second quintile,Food products,30.307153002273
-EE,0.00306981998575604,Second quintile,Non-energy industrial goods,23.5799926500552
-EE,0.00306981998575604,Second quintile,Services,25.6696834206331
-EE,0.00306981998575604,Second quintile,Housing energy,12.7632419103053
-EE,0.00306981998575604,Second quintile,Motor fuels and vehicle operation,7.67992901715734
-EE,0.00306981998575604,Third quintile,Food products,29.7220904030412
-EE,0.00306981998575604,Third quintile,Non-energy industrial goods,23.4140148938202
-EE,0.00306981998575604,Third quintile,Services,27.8234557075896
-EE,0.00306981998575604,Third quintile,Housing energy,10.5281926482029
-EE,0.00306981998575604,Third quintile,Motor fuels and vehicle operation,8.51224634740386
-EE,0.00306981998575604,Fourth quintile,Food products,27.4263060741403
-EE,0.00306981998575604,Fourth quintile,Non-energy industrial goods,24.4930630797854
-EE,0.00306981998575604,Fourth quintile,Services,29.119667875414
-EE,0.00306981998575604,Fourth quintile,Housing energy,9.92141208527862
-EE,0.00306981998575604,Fourth quintile,Motor fuels and vehicle operation,9.03955088557217
-EE,0.00306981998575604,Fifth quintile,Food products,22.8744635095897
-EE,0.00306981998575604,Fifth quintile,Non-energy industrial goods,28.8551323091041
-EE,0.00306981998575604,Fifth quintile,Services,32.5063977238977
-EE,0.00306981998575604,Fifth quintile,Housing energy,8.01423754737035
-EE,0.00306981998575604,Fifth quintile,Motor fuels and vehicle operation,7.74976890955016
-EL,0.0265355239568752,First quintile,Food products,31.962368364855
-EL,0.0265355239568752,First quintile,Non-energy industrial goods,15.3520258777553
-EL,0.0265355239568752,First quintile,Services,38.7404749571725
-EL,0.0265355239568752,First quintile,Housing energy,10.8097519097769
-EL,0.0265355239568752,First quintile,Motor fuels and vehicle operation,3.13537888757843
-EL,0.0265355239568752,Second quintile,Food products,32.1271156245576
-EL,0.0265355239568752,Second quintile,Non-energy industrial goods,15.2625210681889
-EL,0.0265355239568752,Second quintile,Services,38.0966982403634
-EL,0.0265355239568752,Second quintile,Housing energy,9.81816906515181
-EL,0.0265355239568752,Second quintile,Motor fuels and vehicle operation,4.69549599936606
-EL,0.0265355239568752,Third quintile,Food products,28.4087252562351
-EL,0.0265355239568752,Third quintile,Non-energy industrial goods,17.1047048468158
-EL,0.0265355239568752,Third quintile,Services,40.3256033594344
-EL,0.0265355239568752,Third quintile,Housing energy,8.42365719451343
-EL,0.0265355239568752,Third quintile,Motor fuels and vehicle operation,5.73730934188054
-EL,0.0265355239568752,Fourth quintile,Food products,26.6369794660342
-EL,0.0265355239568752,Fourth quintile,Non-energy industrial goods,18.7712900194165
-EL,0.0265355239568752,Fourth quintile,Services,41.0515858117711
-EL,0.0265355239568752,Fourth quintile,Housing energy,6.91751066785468
-EL,0.0265355239568752,Fourth quintile,Motor fuels and vehicle operation,6.6226340353244
-EL,0.0265355239568752,Fifth quintile,Food products,22.0514127088412
-EL,0.0265355239568752,Fifth quintile,Non-energy industrial goods,19.907893024376
-EL,0.0265355239568752,Fifth quintile,Services,46.6348879113031
-EL,0.0265355239568752,Fifth quintile,Housing energy,5.27489714322693
-EL,0.0265355239568752,Fifth quintile,Motor fuels and vehicle operation,6.1309092144169
-ES,0.135489574891328,First quintile,Food products,33.4539493819466
-ES,0.135489574891328,First quintile,Non-energy industrial goods,15.5421248270954
-ES,0.135489574891328,First quintile,Services,33.8814783815909
-ES,0.135489574891328,First quintile,Housing energy,8.91137803110359
-ES,0.135489574891328,First quintile,Motor fuels and vehicle operation,8.21106937892106
-ES,0.135489574891328,Second quintile,Food products,29.4475644035209
-ES,0.135489574891328,Second quintile,Non-energy industrial goods,17.8084842179588
-ES,0.135489574891328,Second quintile,Services,35.5508528888357
-ES,0.135489574891328,Second quintile,Housing energy,7.37180182773992
-ES,0.135489574891328,Second quintile,Motor fuels and vehicle operation,9.82129666322143
-ES,0.135489574891328,Third quintile,Food products,27.3232333684423
-ES,0.135489574891328,Third quintile,Non-energy industrial goods,19.1164174248906
-ES,0.135489574891328,Third quintile,Services,36.763042496541
-ES,0.135489574891328,Third quintile,Housing energy,6.74321708770682
-ES,0.135489574891328,Third quintile,Motor fuels and vehicle operation,10.0540896218909
-ES,0.135489574891328,Fourth quintile,Food products,25.7627615780056
-ES,0.135489574891328,Fourth quintile,Non-energy industrial goods,19.8751872335708
-ES,0.135489574891328,Fourth quintile,Services,39.2104300354098
-ES,0.135489574891328,Fourth quintile,Housing energy,6.21760641882837
-ES,0.135489574891328,Fourth quintile,Motor fuels and vehicle operation,8.93401473355395
-ES,0.135489574891328,Fifth quintile,Food products,21.9425210122704
-ES,0.135489574891328,Fifth quintile,Non-energy industrial goods,19.2131330917374
-ES,0.135489574891328,Fifth quintile,Services,45.0304894125636
-ES,0.135489574891328,Fifth quintile,Housing energy,5.3260148336878
-ES,0.135489574891328,Fifth quintile,Motor fuels and vehicle operation,8.48784164971664
-FI,0.0238586409292959,First quintile,Food products,31.5867512156969
-FI,0.0238586409292959,First quintile,Non-energy industrial goods,23.2455753002353
-FI,0.0238586409292959,First quintile,Services,34.2166305497288
-FI,0.0238586409292959,First quintile,Housing energy,4.49202249814353
-FI,0.0238586409292959,First quintile,Motor fuels and vehicle operation,6.4590204355933
-FI,0.0238586409292959,Second quintile,Food products,23.6523660721923
-FI,0.0238586409292959,Second quintile,Non-energy industrial goods,25.8659539396261
-FI,0.0238586409292959,Second quintile,Services,36.1258648115208
-FI,0.0238586409292959,Second quintile,Housing energy,6.24806129177871
-FI,0.0238586409292959,Second quintile,Motor fuels and vehicle operation,8.10775388528539
-FI,0.0238586409292959,Third quintile,Food products,24.92989257935
-FI,0.0238586409292959,Third quintile,Non-energy industrial goods,25.3986336449869
-FI,0.0238586409292959,Third quintile,Services,33.9847854965305
-FI,0.0238586409292959,Third quintile,Housing energy,6.32318457626442
-FI,0.0238586409292959,Third quintile,Motor fuels and vehicle operation,9.36350370207607
-FI,0.0238586409292959,Fourth quintile,Food products,23.5129062913557
-FI,0.0238586409292959,Fourth quintile,Non-energy industrial goods,26.577857765921
-FI,0.0238586409292959,Fourth quintile,Services,35.3201326728286
-FI,0.0238586409292959,Fourth quintile,Housing energy,5.89320296305774
-FI,0.0238586409292959,Fourth quintile,Motor fuels and vehicle operation,8.69590030691019
-FI,0.0238586409292959,Fifth quintile,Food products,20.2722997007338
-FI,0.0238586409292959,Fifth quintile,Non-energy industrial goods,28.5217479474656
-FI,0.0238586409292959,Fifth quintile,Services,35.2972703557916
-FI,0.0238586409292959,Fifth quintile,Housing energy,5.99265362807627
-FI,0.0238586409292959,Fifth quintile,Motor fuels and vehicle operation,9.91602836825957
-FR,0.250042977479801,First quintile,Food products,26.3043507008174
-FR,0.250042977479801,First quintile,Non-energy industrial goods,21.3642587990669
-FR,0.250042977479801,First quintile,Services,33.120930042899
-FR,0.250042977479801,First quintile,Housing energy,9.14834030056489
-FR,0.250042977479801,First quintile,Motor fuels and vehicle operation,10.0621201561679
-FR,0.250042977479801,Second quintile,Food products,25.4170242228398
-FR,0.250042977479801,Second quintile,Non-energy industrial goods,21.4463756264181
-FR,0.250042977479801,Second quintile,Services,33.5313446449696
-FR,0.250042977479801,Second quintile,Housing energy,8.53458201079241
-FR,0.250042977479801,Second quintile,Motor fuels and vehicle operation,11.0706734945007
-FR,0.250042977479801,Third quintile,Food products,24.8363356396803
-FR,0.250042977479801,Third quintile,Non-energy industrial goods,21.9631414194061
-FR,0.250042977479801,Third quintile,Services,33.609356594366
-FR,0.250042977479801,Third quintile,Housing energy,7.3798372317594
-FR,0.250042977479801,Third quintile,Motor fuels and vehicle operation,12.2113291145612
-FR,0.250042977479801,Fourth quintile,Food products,23.1007566740472
-FR,0.250042977479801,Fourth quintile,Non-energy industrial goods,24.5085550997944
-FR,0.250042977479801,Fourth quintile,Services,34.4154760967757
-FR,0.250042977479801,Fourth quintile,Housing energy,6.45110170920626
-FR,0.250042977479801,Fourth quintile,Motor fuels and vehicle operation,11.5241104203512
-FR,0.250042977479801,Fifth quintile,Food products,19.3834320659777
-FR,0.250042977479801,Fifth quintile,Non-energy industrial goods,26.0864023842198
-FR,0.250042977479801,Fifth quintile,Services,38.5063438477274
-FR,0.250042977479801,Fifth quintile,Housing energy,5.55260467547204
-FR,0.250042977479801,Fifth quintile,Motor fuels and vehicle operation,10.4712170269193
-HR,0.0082885139615413,First quintile,Food products,43.4607969690489
-HR,0.0082885139615413,First quintile,Non-energy industrial goods,13.857880226667
-HR,0.0082885139615413,First quintile,Services,23.8479204061749
-HR,0.0082885139615413,First quintile,Housing energy,15.3683889453948
-HR,0.0082885139615413,First quintile,Motor fuels and vehicle operation,3.46501345241233
-HR,0.0082885139615413,Second quintile,Food products,35.985813326936
-HR,0.0082885139615413,Second quintile,Non-energy industrial goods,17.3043021790694
-HR,0.0082885139615413,Second quintile,Services,28.6578553520112
-HR,0.0082885139615413,Second quintile,Housing energy,11.4014538248969
-HR,0.0082885139615413,Second quintile,Motor fuels and vehicle operation,6.65057531690287
-HR,0.0082885139615413,Third quintile,Food products,29.9295063157121
-HR,0.0082885139615413,Third quintile,Non-energy industrial goods,20.5250001741244
-HR,0.0082885139615413,Third quintile,Services,33.2059781625967
-HR,0.0082885139615413,Third quintile,Housing energy,8.8140574822683
-HR,0.0082885139615413,Third quintile,Motor fuels and vehicle operation,7.52545786509475
-HR,0.0082885139615413,Fourth quintile,Food products,26.7432107233056
-HR,0.0082885139615413,Fourth quintile,Non-energy industrial goods,20.1666729775522
-HR,0.0082885139615413,Fourth quintile,Services,36.9322425827451
-HR,0.0082885139615413,Fourth quintile,Housing energy,7.50664454940849
-HR,0.0082885139615413,Fourth quintile,Motor fuels and vehicle operation,8.65122916727515
-HR,0.0082885139615413,Fifth quintile,Food products,23.8878966950719
-HR,0.0082885139615413,Fifth quintile,Non-energy industrial goods,23.1405978068889
-HR,0.0082885139615413,Fifth quintile,Services,37.7545456988423
-HR,0.0082885139615413,Fifth quintile,Housing energy,6.62301416690274
-HR,0.0082885139615413,Fifth quintile,Motor fuels and vehicle operation,8.59394563235281
-IE,0.0181487757557897,First quintile,Food products,27.2421048663943
-IE,0.0181487757557897,First quintile,Non-energy industrial goods,17.6694421425428
-IE,0.0181487757557897,First quintile,Services,38.5540384163444
-IE,0.0181487757557897,First quintile,Housing energy,9.57029686332583
-IE,0.0181487757557897,First quintile,Motor fuels and vehicle operation,6.96411771098509
-IE,0.0181487757557897,Second quintile,Food products,26.1533338187276
-IE,0.0181487757557897,Second quintile,Non-energy industrial goods,21.3299372514824
-IE,0.0181487757557897,Second quintile,Services,38.3897092440881
-IE,0.0181487757557897,Second quintile,Housing energy,7.37112002880298
-IE,0.0181487757557897,Second quintile,Motor fuels and vehicle operation,6.75589965635363
-IE,0.0181487757557897,Third quintile,Food products,21.1009360592441
-IE,0.0181487757557897,Third quintile,Non-energy industrial goods,19.8671607983111
-IE,0.0181487757557897,Third quintile,Services,45.8294762567
-IE,0.0181487757557897,Third quintile,Housing energy,5.75134802960935
-IE,0.0181487757557897,Third quintile,Motor fuels and vehicle operation,7.45107885632353
-IE,0.0181487757557897,Fourth quintile,Food products,17.6160472256811
-IE,0.0181487757557897,Fourth quintile,Non-energy industrial goods,22.5384324668293
-IE,0.0181487757557897,Fourth quintile,Services,47.6615086746861
-IE,0.0181487757557897,Fourth quintile,Housing energy,4.99476710846768
-IE,0.0181487757557897,Fourth quintile,Motor fuels and vehicle operation,7.18924452433776
-IE,0.0181487757557897,Fifth quintile,Food products,15.7655987634768
-IE,0.0181487757557897,Fifth quintile,Non-energy industrial goods,20.6949446330797
-IE,0.0181487757557897,Fifth quintile,Services,54.0321345120642
-IE,0.0181487757557897,Fifth quintile,Housing energy,3.5086729728575
-IE,0.0181487757557897,Fifth quintile,Motor fuels and vehicle operation,5.99864911876162
-LT,0.00726933372627029,First quintile,Food products,35.8576317574225
-LT,0.00726933372627029,First quintile,Non-energy industrial goods,24.2612130858773
-LT,0.00726933372627029,First quintile,Services,21.7960167822867
-LT,0.00726933372627029,First quintile,Housing energy,10.2362882238933
-LT,0.00726933372627029,First quintile,Motor fuels and vehicle operation,7.84885014931232
-LT,0.00726933372627029,Second quintile,Food products,29.8082038573328
-LT,0.00726933372627029,Second quintile,Non-energy industrial goods,27.6053806488175
-LT,0.00726933372627029,Second quintile,Services,25.0339077752648
-LT,0.00726933372627029,Second quintile,Housing energy,8.21804810098895
-LT,0.00726933372627029,Second quintile,Motor fuels and vehicle operation,9.33445961679514
-LT,0.00726933372627029,Third quintile,Food products,28.6814567801
-LT,0.00726933372627029,Third quintile,Non-energy industrial goods,26.3916500426602
-LT,0.00726933372627029,Third quintile,Services,26.8582099312119
-LT,0.00726933372627029,Third quintile,Housing energy,6.62609065156093
-LT,0.00726933372627029,Third quintile,Motor fuels and vehicle operation,11.4425925945102
-LT,0.00726933372627029,Fourth quintile,Food products,28.5533628899683
-LT,0.00726933372627029,Fourth quintile,Non-energy industrial goods,23.9372242447431
-LT,0.00726933372627029,Fourth quintile,Services,29.2178093071265
-LT,0.00726933372627029,Fourth quintile,Housing energy,6.457255324856
-LT,0.00726933372627029,Fourth quintile,Motor fuels and vehicle operation,11.8343482330938
-LT,0.00726933372627029,Fifth quintile,Food products,23.4912654501921
-LT,0.00726933372627029,Fifth quintile,Non-energy industrial goods,28.5299239047107
-LT,0.00726933372627029,Fifth quintile,Services,32.6258452840472
-LT,0.00726933372627029,Fifth quintile,Housing energy,4.28035307380993
-LT,0.00726933372627029,Fifth quintile,Motor fuels and vehicle operation,11.0726122879983
-LU,0.0042240723004003,First quintile,Food products,36.1342874414415
-LU,0.0042240723004003,First quintile,Non-energy industrial goods,18.7449948042891
-LU,0.0042240723004003,First quintile,Services,26.8699765552134
-LU,0.0042240723004003,First quintile,Housing energy,5.36290721978357
-LU,0.0042240723004003,First quintile,Motor fuels and vehicle operation,12.8878339813045
-LU,0.0042240723004003,Second quintile,Food products,27.9158648711153
-LU,0.0042240723004003,Second quintile,Non-energy industrial goods,26.2303549055915
-LU,0.0042240723004003,Second quintile,Services,26.9636362373914
-LU,0.0042240723004003,Second quintile,Housing energy,4.12418869310986
-LU,0.0042240723004003,Second quintile,Motor fuels and vehicle operation,14.7659552934305
-LU,0.0042240723004003,Third quintile,Food products,26.5880453974933
-LU,0.0042240723004003,Third quintile,Non-energy industrial goods,23.6291109468137
-LU,0.0042240723004003,Third quintile,Services,31.7651097170691
-LU,0.0042240723004003,Third quintile,Housing energy,4.06613672414203
-LU,0.0042240723004003,Third quintile,Motor fuels and vehicle operation,13.9515972147469
-LU,0.0042240723004003,Fourth quintile,Food products,22.4823566476101
-LU,0.0042240723004003,Fourth quintile,Non-energy industrial goods,24.8355244011474
-LU,0.0042240723004003,Fourth quintile,Services,34.9546144473904
-LU,0.0042240723004003,Fourth quintile,Housing energy,4.12825229842283
-LU,0.0042240723004003,Fourth quintile,Motor fuels and vehicle operation,13.5992522048335
-LU,0.0042240723004003,Fifth quintile,Food products,19.7938490482666
-LU,0.0042240723004003,Fifth quintile,Non-energy industrial goods,25.2407910238658
-LU,0.0042240723004003,Fifth quintile,Services,38.8356479653425
-LU,0.0042240723004003,Fifth quintile,Housing energy,2.94411719574055
-LU,0.0042240723004003,Fifth quintile,Motor fuels and vehicle operation,13.1855947661155
-LV,0.00352415334364793,First quintile,Food products,45.7444035869829
-LV,0.00352415334364793,First quintile,Non-energy industrial goods,11.4781148287545
-LV,0.00352415334364793,First quintile,Services,19.367169377723
-LV,0.00352415334364793,First quintile,Housing energy,20.2242924821727
-LV,0.00352415334364793,First quintile,Motor fuels and vehicle operation,3.18601972646106
-LV,0.00352415334364793,Second quintile,Food products,44.2265390070167
-LV,0.00352415334364793,Second quintile,Non-energy industrial goods,11.037653093837
-LV,0.00352415334364793,Second quintile,Services,22.9985432248062
-LV,0.00352415334364793,Second quintile,Housing energy,14.5656171051993
-LV,0.00352415334364793,Second quintile,Motor fuels and vehicle operation,7.17164757141822
-LV,0.00352415334364793,Third quintile,Food products,39.341543390162
-LV,0.00352415334364793,Third quintile,Non-energy industrial goods,11.2206310934204
-LV,0.00352415334364793,Third quintile,Services,27.0127296309686
-LV,0.00352415334364793,Third quintile,Housing energy,11.9995412217017
-LV,0.00352415334364793,Third quintile,Motor fuels and vehicle operation,10.4255546641457
-LV,0.00352415334364793,Fourth quintile,Food products,39.4063218317354
-LV,0.00352415334364793,Fourth quintile,Non-energy industrial goods,12.1883690156385
-LV,0.00352415334364793,Fourth quintile,Services,25.9609857817111
-LV,0.00352415334364793,Fourth quintile,Housing energy,10.2692515145549
-LV,0.00352415334364793,Fourth quintile,Motor fuels and vehicle operation,12.175071856549
-LV,0.00352415334364793,Fifth quintile,Food products,32.7422069369476
-LV,0.00352415334364793,Fifth quintile,Non-energy industrial goods,12.9425705094093
-LV,0.00352415334364793,Fifth quintile,Services,32.5387617019085
-LV,0.00352415334364793,Fifth quintile,Housing energy,8.30850245690197
-LV,0.00352415334364793,Fifth quintile,Motor fuels and vehicle operation,13.4679583934549
-MT,0.00126476583413149,First quintile,Food products,30.6334166366657
-MT,0.00126476583413149,First quintile,Non-energy industrial goods,18.4356277305468
-MT,0.00126476583413149,First quintile,Services,41.8462287932835
-MT,0.00126476583413149,First quintile,Housing energy,4.0007585884156
-MT,0.00126476583413149,First quintile,Motor fuels and vehicle operation,5.08396824918027
-MT,0.00126476583413149,Second quintile,Food products,28.9444387769991
-MT,0.00126476583413149,Second quintile,Non-energy industrial goods,19.9269537591516
-MT,0.00126476583413149,Second quintile,Services,41.0788235000915
-MT,0.00126476583413149,Second quintile,Housing energy,3.89620096372665
-MT,0.00126476583413149,Second quintile,Motor fuels and vehicle operation,6.15358299764928
-MT,0.00126476583413149,Third quintile,Food products,23.5950040554611
-MT,0.00126476583413149,Third quintile,Non-energy industrial goods,22.2294613781885
-MT,0.00126476583413149,Third quintile,Services,44.4805139613833
-MT,0.00126476583413149,Third quintile,Housing energy,2.95260070488457
-MT,0.00126476583413149,Third quintile,Motor fuels and vehicle operation,6.74241989968429
-MT,0.00126476583413149,Fourth quintile,Food products,20.4728453891506
-MT,0.00126476583413149,Fourth quintile,Non-energy industrial goods,24.4906083844696
-MT,0.00126476583413149,Fourth quintile,Services,45.9346412853436
-MT,0.00126476583413149,Fourth quintile,Housing energy,2.55050052947492
-MT,0.00126476583413149,Fourth quintile,Motor fuels and vehicle operation,6.55140441217731
-MT,0.00126476583413149,Fifth quintile,Food products,17.5507790295665
-MT,0.00126476583413149,Fifth quintile,Non-energy industrial goods,25.3963611913477
-MT,0.00126476583413149,Fifth quintile,Services,47.7887225828842
-MT,0.00126476583413149,Fifth quintile,Housing energy,2.13292235330612
-MT,0.00126476583413149,Fifth quintile,Motor fuels and vehicle operation,7.13121484429256
-NL,0.0657432648149513,First quintile,Food products,27.5683837169409
-NL,0.0657432648149513,First quintile,Non-energy industrial goods,24.749801377931
-NL,0.0657432648149513,First quintile,Services,32.4934040376692
-NL,0.0657432648149513,First quintile,Housing energy,11.0178387750161
-NL,0.0657432648149513,First quintile,Motor fuels and vehicle operation,4.17057209301875
-NL,0.0657432648149513,Second quintile,Food products,24.2642253474488
-NL,0.0657432648149513,Second quintile,Non-energy industrial goods,27.2549557638055
-NL,0.0657432648149513,Second quintile,Services,31.9878570259748
-NL,0.0657432648149513,Second quintile,Housing energy,9.73971991494581
-NL,0.0657432648149513,Second quintile,Motor fuels and vehicle operation,6.7532419482325
-NL,0.0657432648149513,Third quintile,Food products,22.3352151826965
-NL,0.0657432648149513,Third quintile,Non-energy industrial goods,27.1780532081645
-NL,0.0657432648149513,Third quintile,Services,33.5437590088744
-NL,0.0657432648149513,Third quintile,Housing energy,8.37430776045499
-NL,0.0657432648149513,Third quintile,Motor fuels and vehicle operation,8.56866483990229
-NL,0.0657432648149513,Fourth quintile,Food products,19.979732023304
-NL,0.0657432648149513,Fourth quintile,Non-energy industrial goods,30.7118775934183
-NL,0.0657432648149513,Fourth quintile,Services,33.2544397236878
-NL,0.0657432648149513,Fourth quintile,Housing energy,7.42263253222397
-NL,0.0657432648149513,Fourth quintile,Motor fuels and vehicle operation,8.63131812725406
-NL,0.0657432648149513,Fifth quintile,Food products,17.7261514551401
-NL,0.0657432648149513,Fifth quintile,Non-energy industrial goods,31.3879498053652
-NL,0.0657432648149513,Fifth quintile,Services,34.1622708402015
-NL,0.0657432648149513,Fifth quintile,Housing energy,6.02121248508449
-NL,0.0657432648149513,Fifth quintile,Motor fuels and vehicle operation,10.70241541389
-SI,0.00516957685601316,First quintile,Food products,32.9085164941333
-SI,0.00516957685601316,First quintile,Non-energy industrial goods,19.5295186054765
-SI,0.00516957685601316,First quintile,Services,29.3727860554888
-SI,0.00516957685601316,First quintile,Housing energy,11.4572799057009
-SI,0.00516957685601316,First quintile,Motor fuels and vehicle operation,6.73189893923313
-SI,0.00516957685601316,Second quintile,Food products,27.8507264282503
-SI,0.00516957685601316,Second quintile,Non-energy industrial goods,24.4105515574567
-SI,0.00516957685601316,Second quintile,Services,29.7045997753083
-SI,0.00516957685601316,Second quintile,Housing energy,9.28012962254452
-SI,0.00516957685601316,Second quintile,Motor fuels and vehicle operation,8.75399261617378
-SI,0.00516957685601316,Third quintile,Food products,23.9142123624224
-SI,0.00516957685601316,Third quintile,Non-energy industrial goods,26.8040360643659
-SI,0.00516957685601316,Third quintile,Services,30.9842644648236
-SI,0.00516957685601316,Third quintile,Housing energy,7.91552536488274
-SI,0.00516957685601316,Third quintile,Motor fuels and vehicle operation,10.3819617439085
-SI,0.00516957685601316,Fourth quintile,Food products,21.322383942199
-SI,0.00516957685601316,Fourth quintile,Non-energy industrial goods,28.3675187555195
-SI,0.00516957685601316,Fourth quintile,Services,32.9222123862903
-SI,0.00516957685601316,Fourth quintile,Housing energy,6.51541611785521
-SI,0.00516957685601316,Fourth quintile,Motor fuels and vehicle operation,10.8724687977871
-SI,0.00516957685601316,Fifth quintile,Food products,18.3762408869039
-SI,0.00516957685601316,Fifth quintile,Non-energy industrial goods,29.3396258711082
-SI,0.00516957685601316,Fifth quintile,Services,35.6989588747365
-SI,0.00516957685601316,Fifth quintile,Housing energy,5.62900529532294
-SI,0.00516957685601316,Fifth quintile,Motor fuels and vehicle operation,10.9561690720525
-SK,0.010167243792824,First quintile,Food products,32.7118757510094
-SK,0.010167243792824,First quintile,Non-energy industrial goods,19.8220087109342
-SK,0.010167243792824,First quintile,Services,28.1101578283769
-SK,0.010167243792824,First quintile,Housing energy,17.3745679332156
-SK,0.010167243792824,First quintile,Motor fuels and vehicle operation,1.9813897763854
-SK,0.010167243792824,Second quintile,Food products,30.5961177926379
-SK,0.010167243792824,Second quintile,Non-energy industrial goods,24.0016307382572
-SK,0.010167243792824,Second quintile,Services,28.3076630238416
-SK,0.010167243792824,Second quintile,Housing energy,13.6612615257159
-SK,0.010167243792824,Second quintile,Motor fuels and vehicle operation,3.43332691962807
-SK,0.010167243792824,Third quintile,Food products,29.7835342438332
-SK,0.010167243792824,Third quintile,Non-energy industrial goods,23.8423794469765
-SK,0.010167243792824,Third quintile,Services,29.794382279038
-SK,0.010167243792824,Third quintile,Housing energy,11.829998658029
-SK,0.010167243792824,Third quintile,Motor fuels and vehicle operation,4.74970537179214
-SK,0.010167243792824,Fourth quintile,Food products,28.8712349050666
-SK,0.010167243792824,Fourth quintile,Non-energy industrial goods,24.8437694885463
-SK,0.010167243792824,Fourth quintile,Services,30.5147167902574
-SK,0.010167243792824,Fourth quintile,Housing energy,11.1437327160447
-SK,0.010167243792824,Fourth quintile,Motor fuels and vehicle operation,4.62654610016162
-SK,0.010167243792824,Fifth quintile,Food products,28.771779235654
-SK,0.010167243792824,Fifth quintile,Non-energy industrial goods,22.773272138805
-SK,0.010167243792824,Fifth quintile,Services,33.1993978968223
-SK,0.010167243792824,Fifth quintile,Housing energy,10.6803807485808
-SK,0.010167243792824,Fifth quintile,Motor fuels and vehicle operation,4.57516998029904
+AT,0.0410881854010236,First quintile,Food products,22.6692982081669
+AT,0.0410881854010236,First quintile,Non-energy industrial goods,23.9129422258087
+AT,0.0410881854010236,First quintile,Services,39.4527063952435
+AT,0.0410881854010236,First quintile,Housing energy,7.3399015740824
+AT,0.0410881854010236,First quintile,Motor fuels and vehicle operation,6.62515159428658
+AT,0.0410881854010236,Second quintile,Food products,20.2475923912004
+AT,0.0410881854010236,Second quintile,Non-energy industrial goods,24.6245490383501
+AT,0.0410881854010236,Second quintile,Services,40.0607767118961
+AT,0.0410881854010236,Second quintile,Housing energy,6.66127250051108
+AT,0.0410881854010236,Second quintile,Motor fuels and vehicle operation,8.40580935669608
+AT,0.0410881854010236,Third quintile,Food products,19.9796927451098
+AT,0.0410881854010236,Third quintile,Non-energy industrial goods,27.0170804817266
+AT,0.0410881854010236,Third quintile,Services,38.6417838468206
+AT,0.0410881854010236,Third quintile,Housing energy,5.63975076817467
+AT,0.0410881854010236,Third quintile,Motor fuels and vehicle operation,8.72169215628935
+AT,0.0410881854010236,Fourth quintile,Food products,17.6139308576911
+AT,0.0410881854010236,Fourth quintile,Non-energy industrial goods,29.4812834069919
+AT,0.0410881854010236,Fourth quintile,Services,38.3188970072696
+AT,0.0410881854010236,Fourth quintile,Housing energy,5.01467799273959
+AT,0.0410881854010236,Fourth quintile,Motor fuels and vehicle operation,9.57121073421276
+AT,0.0410881854010236,Fifth quintile,Food products,15.742061157449
+AT,0.0410881854010236,Fifth quintile,Non-energy industrial goods,30.1905069688527
+AT,0.0410881854010236,Fifth quintile,Services,40.5428873721999
+AT,0.0410881854010236,Fifth quintile,Housing energy,4.33445238414052
+AT,0.0410881854010236,Fifth quintile,Motor fuels and vehicle operation,9.19009212061231
+BE,0.0499549103776441,First quintile,Food products,26.273619669328
+BE,0.0499549103776441,First quintile,Non-energy industrial goods,19.3115128176308
+BE,0.0499549103776441,First quintile,Services,38.0708700049425
+BE,0.0499549103776441,First quintile,Housing energy,10.7981036627491
+BE,0.0499549103776441,First quintile,Motor fuels and vehicle operation,5.54589384737624
+BE,0.0499549103776441,Second quintile,Food products,26.2031092069657
+BE,0.0499549103776441,Second quintile,Non-energy industrial goods,22.3354035358109
+BE,0.0499549103776441,Second quintile,Services,33.6622564751857
+BE,0.0499549103776441,Second quintile,Housing energy,9.9476081924494
+BE,0.0499549103776441,Second quintile,Motor fuels and vehicle operation,7.85162258910764
+BE,0.0499549103776441,Third quintile,Food products,24.9033831565559
+BE,0.0499549103776441,Third quintile,Non-energy industrial goods,24.1196282807332
+BE,0.0499549103776441,Third quintile,Services,34.8942497219014
+BE,0.0499549103776441,Third quintile,Housing energy,8.98242243594441
+BE,0.0499549103776441,Third quintile,Motor fuels and vehicle operation,7.10031640568424
+BE,0.0499549103776441,Fourth quintile,Food products,23.4680790305919
+BE,0.0499549103776441,Fourth quintile,Non-energy industrial goods,28.388568391791
+BE,0.0499549103776441,Fourth quintile,Services,32.7752771621544
+BE,0.0499549103776441,Fourth quintile,Housing energy,7.57048839183231
+BE,0.0499549103776441,Fourth quintile,Motor fuels and vehicle operation,7.79758702306282
+BE,0.0499549103776441,Fifth quintile,Food products,22.2938791339096
+BE,0.0499549103776441,Fifth quintile,Non-energy industrial goods,29.0633481066416
+BE,0.0499549103776441,Fifth quintile,Services,35.8967938859902
+BE,0.0499549103776441,Fifth quintile,Housing energy,6.44116078981833
+BE,0.0499549103776441,Fifth quintile,Motor fuels and vehicle operation,6.3048180831036
+CY,0.00287071843280088,First quintile,Food products,36.7763224084978
+CY,0.00287071843280088,First quintile,Non-energy industrial goods,14.3340024348185
+CY,0.00287071843280088,First quintile,Services,34.0451088143246
+CY,0.00287071843280088,First quintile,Housing energy,5.98567592022495
+CY,0.00287071843280088,First quintile,Motor fuels and vehicle operation,8.85889042211736
+CY,0.00287071843280088,Second quintile,Food products,31.0037340030564
+CY,0.00287071843280088,Second quintile,Non-energy industrial goods,17.0288007506619
+CY,0.00287071843280088,Second quintile,Services,37.5138169282929
+CY,0.00287071843280088,Second quintile,Housing energy,5.28160943197491
+CY,0.00287071843280088,Second quintile,Motor fuels and vehicle operation,9.17203888573593
+CY,0.00287071843280088,Third quintile,Food products,24.5923185140612
+CY,0.00287071843280088,Third quintile,Non-energy industrial goods,19.6290130774504
+CY,0.00287071843280088,Third quintile,Services,41.9836938874088
+CY,0.00287071843280088,Third quintile,Housing energy,4.55495287474325
+CY,0.00287071843280088,Third quintile,Motor fuels and vehicle operation,9.24002164643458
+CY,0.00287071843280088,Fourth quintile,Food products,20.0609338359679
+CY,0.00287071843280088,Fourth quintile,Non-energy industrial goods,21.4660665930564
+CY,0.00287071843280088,Fourth quintile,Services,46.1233607297875
+CY,0.00287071843280088,Fourth quintile,Housing energy,3.9518581585228
+CY,0.00287071843280088,Fourth quintile,Motor fuels and vehicle operation,8.39778068266223
+CY,0.00287071843280088,Fifth quintile,Food products,14.595204453038
+CY,0.00287071843280088,Fifth quintile,Non-energy industrial goods,22.0607529119515
+CY,0.00287071843280088,Fifth quintile,Services,52.6575072990372
+CY,0.00287071843280088,Fifth quintile,Housing energy,3.51808426850135
+CY,0.00287071843280088,Fifth quintile,Motor fuels and vehicle operation,7.16845106752181
+DE,0.332060094879497,First quintile,Food products,25.4265345506542
+DE,0.332060094879497,First quintile,Non-energy industrial goods,19.7802926374132
+DE,0.332060094879497,First quintile,Services,35.0909687976717
+DE,0.332060094879497,First quintile,Housing energy,13.5217900390429
+DE,0.332060094879497,First quintile,Motor fuels and vehicle operation,6.18041397706492
+DE,0.332060094879497,Second quintile,Food products,22.3412966777143
+DE,0.332060094879497,Second quintile,Non-energy industrial goods,22.2239660099224
+DE,0.332060094879497,Second quintile,Services,35.3533704932409
+DE,0.332060094879497,Second quintile,Housing energy,11.394385776245
+DE,0.332060094879497,Second quintile,Motor fuels and vehicle operation,8.68698104445421
+DE,0.332060094879497,Third quintile,Food products,20.7198614647057
+DE,0.332060094879497,Third quintile,Non-energy industrial goods,25.0489808926523
+DE,0.332060094879497,Third quintile,Services,34.6486033514256
+DE,0.332060094879497,Third quintile,Housing energy,10.0933303668628
+DE,0.332060094879497,Third quintile,Motor fuels and vehicle operation,9.48922392393444
+DE,0.332060094879497,Fourth quintile,Food products,19.593148981213
+DE,0.332060094879497,Fourth quintile,Non-energy industrial goods,25.9207372709859
+DE,0.332060094879497,Fourth quintile,Services,35.6168020086632
+DE,0.332060094879497,Fourth quintile,Housing energy,8.83570351811222
+DE,0.332060094879497,Fourth quintile,Motor fuels and vehicle operation,10.0336082224204
+DE,0.332060094879497,Fifth quintile,Food products,16.4123158007973
+DE,0.332060094879497,Fifth quintile,Non-energy industrial goods,30.2043662416703
+DE,0.332060094879497,Fifth quintile,Services,35.9850975560465
+DE,0.332060094879497,Fifth quintile,Housing energy,6.80317700387804
+DE,0.332060094879497,Fifth quintile,Motor fuels and vehicle operation,10.595043395895
+EE,0.00324235213721467,First quintile,Food products,33.3325257593579
+EE,0.00324235213721467,First quintile,Non-energy industrial goods,20.358873297439
+EE,0.00324235213721467,First quintile,Services,23.5863023323601
+EE,0.00324235213721467,First quintile,Housing energy,17.1876468357848
+EE,0.00324235213721467,First quintile,Motor fuels and vehicle operation,5.53465177563431
+EE,0.00324235213721467,Second quintile,Food products,30.5550520874494
+EE,0.00324235213721467,Second quintile,Non-energy industrial goods,23.5425271061012
+EE,0.00324235213721467,Second quintile,Services,25.0968246621799
+EE,0.00324235213721467,Second quintile,Housing energy,13.0422796294495
+EE,0.00324235213721467,Second quintile,Motor fuels and vehicle operation,7.76331651520877
+EE,0.00324235213721467,Third quintile,Food products,30.0819639120344
+EE,0.00324235213721467,Third quintile,Non-energy industrial goods,23.4057931512289
+EE,0.00324235213721467,Third quintile,Services,27.3653397546178
+EE,0.00324235213721467,Third quintile,Housing energy,10.5372947237594
+EE,0.00324235213721467,Third quintile,Motor fuels and vehicle operation,8.60960845842132
+EE,0.00324235213721467,Fourth quintile,Food products,27.8469941334311
+EE,0.00324235213721467,Fourth quintile,Non-energy industrial goods,24.6939439056342
+EE,0.00324235213721467,Fourth quintile,Services,28.5787677026444
+EE,0.00324235213721467,Fourth quintile,Housing energy,9.82031934775739
+EE,0.00324235213721467,Fourth quintile,Motor fuels and vehicle operation,9.05997491063854
+EE,0.00324235213721467,Fifth quintile,Food products,22.8128082850875
+EE,0.00324235213721467,Fifth quintile,Non-energy industrial goods,29.3053996155762
+EE,0.00324235213721467,Fifth quintile,Services,31.9548040846696
+EE,0.00324235213721467,Fifth quintile,Housing energy,8.1125007526954
+EE,0.00324235213721467,Fifth quintile,Motor fuels and vehicle operation,7.81448726156
+EL,0.0278061713841329,First quintile,Food products,32.3536506124569
+EL,0.0278061713841329,First quintile,Non-energy industrial goods,15.2285413119231
+EL,0.0278061713841329,First quintile,Services,38.7344847265836
+EL,0.0278061713841329,First quintile,Housing energy,10.5413181850016
+EL,0.0278061713841329,First quintile,Motor fuels and vehicle operation,3.1420051643973
+EL,0.0278061713841329,Second quintile,Food products,32.3435372113822
+EL,0.0278061713841329,Second quintile,Non-energy industrial goods,15.4146069260687
+EL,0.0278061713841329,Second quintile,Services,37.7802419543316
+EL,0.0278061713841329,Second quintile,Housing energy,9.71642408132455
+EL,0.0278061713841329,Second quintile,Motor fuels and vehicle operation,4.74518982648036
+EL,0.0278061713841329,Third quintile,Food products,28.4597743037694
+EL,0.0278061713841329,Third quintile,Non-energy industrial goods,17.1677638535307
+EL,0.0278061713841329,Third quintile,Services,40.3198250211924
+EL,0.0278061713841329,Third quintile,Housing energy,8.27501465632714
+EL,0.0278061713841329,Third quintile,Motor fuels and vehicle operation,5.77762216516385
+EL,0.0278061713841329,Fourth quintile,Food products,26.5234247749683
+EL,0.0278061713841329,Fourth quintile,Non-energy industrial goods,18.7948347339497
+EL,0.0278061713841329,Fourth quintile,Services,41.0819087988711
+EL,0.0278061713841329,Fourth quintile,Housing energy,6.94834751637304
+EL,0.0278061713841329,Fourth quintile,Motor fuels and vehicle operation,6.65148417570368
+EL,0.0278061713841329,Fifth quintile,Food products,21.8526282362959
+EL,0.0278061713841329,Fifth quintile,Non-energy industrial goods,19.8498242847037
+EL,0.0278061713841329,Fifth quintile,Services,46.7839050833
+EL,0.0278061713841329,Fifth quintile,Housing energy,5.43956889006046
+EL,0.0278061713841329,Fifth quintile,Motor fuels and vehicle operation,6.07407350579521
+ES,0.142180496974322,First quintile,Food products,33.3732111328669
+ES,0.142180496974322,First quintile,Non-energy industrial goods,15.5332192553862
+ES,0.142180496974322,First quintile,Services,34.1715288037436
+ES,0.142180496974322,First quintile,Housing energy,8.72879927916278
+ES,0.142180496974322,First quintile,Motor fuels and vehicle operation,8.19324152948597
+ES,0.142180496974322,Second quintile,Food products,29.3363777887917
+ES,0.142180496974322,Second quintile,Non-energy industrial goods,17.6957709071916
+ES,0.142180496974322,Second quintile,Services,35.8286183568175
+ES,0.142180496974322,Second quintile,Housing energy,7.29807844371907
+ES,0.142180496974322,Second quintile,Motor fuels and vehicle operation,9.84115450476269
+ES,0.142180496974322,Third quintile,Food products,27.2769084331365
+ES,0.142180496974322,Third quintile,Non-energy industrial goods,19.0569902958737
+ES,0.142180496974322,Third quintile,Services,36.8710678813647
+ES,0.142180496974322,Third quintile,Housing energy,6.71869257910515
+ES,0.142180496974322,Third quintile,Motor fuels and vehicle operation,10.0763408099794
+ES,0.142180496974322,Fourth quintile,Food products,25.7504538130196
+ES,0.142180496974322,Fourth quintile,Non-energy industrial goods,19.9543656595635
+ES,0.142180496974322,Fourth quintile,Services,39.1694717938204
+ES,0.142180496974322,Fourth quintile,Housing energy,6.24368002439853
+ES,0.142180496974322,Fourth quintile,Motor fuels and vehicle operation,8.8820287085671
+ES,0.142180496974322,Fifth quintile,Food products,22.0438562348295
+ES,0.142180496974322,Fifth quintile,Non-energy industrial goods,19.250315272982
+ES,0.142180496974322,Fifth quintile,Services,44.7921057621005
+ES,0.142180496974322,Fifth quintile,Housing energy,5.40569530686882
+ES,0.142180496974322,Fifth quintile,Motor fuels and vehicle operation,8.50802742320149
+FI,0.0236575236551706,First quintile,Food products,31.0697067801273
+FI,0.0236575236551706,First quintile,Non-energy industrial goods,23.3466327225268
+FI,0.0236575236551706,First quintile,Services,34.9584190987105
+FI,0.0236575236551706,First quintile,Housing energy,4.01437887258523
+FI,0.0236575236551706,First quintile,Motor fuels and vehicle operation,6.61086252559049
+FI,0.0236575236551706,Second quintile,Food products,23.3708776536392
+FI,0.0236575236551706,Second quintile,Non-energy industrial goods,25.6513103543417
+FI,0.0236575236551706,Second quintile,Services,36.5416203757465
+FI,0.0236575236551706,Second quintile,Housing energy,5.84281188240732
+FI,0.0236575236551706,Second quintile,Motor fuels and vehicle operation,8.59337973416041
+FI,0.0236575236551706,Third quintile,Food products,24.5595228244574
+FI,0.0236575236551706,Third quintile,Non-energy industrial goods,25.5282583209898
+FI,0.0236575236551706,Third quintile,Services,33.6104171676761
+FI,0.0236575236551706,Third quintile,Housing energy,6.67163473145765
+FI,0.0236575236551706,Third quintile,Motor fuels and vehicle operation,9.63016695474173
+FI,0.0236575236551706,Fourth quintile,Food products,23.5856161459574
+FI,0.0236575236551706,Fourth quintile,Non-energy industrial goods,26.7355152341342
+FI,0.0236575236551706,Fourth quintile,Services,34.9941011683468
+FI,0.0236575236551706,Fourth quintile,Housing energy,5.82675122840339
+FI,0.0236575236551706,Fourth quintile,Motor fuels and vehicle operation,8.85801622323092
+FI,0.0236575236551706,Fifth quintile,Food products,20.5367816520362
+FI,0.0236575236551706,Fifth quintile,Non-energy industrial goods,28.7033460529492
+FI,0.0236575236551706,Fifth quintile,Services,35.005544310378
+FI,0.0236575236551706,Fifth quintile,Housing energy,6.1709283665016
+FI,0.0236575236551706,Fifth quintile,Motor fuels and vehicle operation,9.58339961841546
+FR,0.251695774968927,First quintile,Food products,26.3340041857969
+FR,0.251695774968927,First quintile,Non-energy industrial goods,21.4575757464804
+FR,0.251695774968927,First quintile,Services,32.8876580091902
+FR,0.251695774968927,First quintile,Housing energy,9.14386004252182
+FR,0.251695774968927,First quintile,Motor fuels and vehicle operation,10.1769020160327
+FR,0.251695774968927,Second quintile,Food products,25.4880156627417
+FR,0.251695774968927,Second quintile,Non-energy industrial goods,21.3165335751454
+FR,0.251695774968927,Second quintile,Services,33.4906510817622
+FR,0.251695774968927,Second quintile,Housing energy,8.37885272794103
+FR,0.251695774968927,Second quintile,Motor fuels and vehicle operation,11.3259469520068
+FR,0.251695774968927,Third quintile,Food products,25.0343980344857
+FR,0.251695774968927,Third quintile,Non-energy industrial goods,21.8881108128578
+FR,0.251695774968927,Third quintile,Services,33.7735352049265
+FR,0.251695774968927,Third quintile,Housing energy,7.2893657174858
+FR,0.251695774968927,Third quintile,Motor fuels and vehicle operation,12.0145902297329
+FR,0.251695774968927,Fourth quintile,Food products,23.1452352832323
+FR,0.251695774968927,Fourth quintile,Non-energy industrial goods,24.4774506933013
+FR,0.251695774968927,Fourth quintile,Services,34.2499500166889
+FR,0.251695774968927,Fourth quintile,Housing energy,6.69643238148718
+FR,0.251695774968927,Fourth quintile,Motor fuels and vehicle operation,11.4309316253432
+FR,0.251695774968927,Fifth quintile,Food products,19.2798625354211
+FR,0.251695774968927,Fifth quintile,Non-energy industrial goods,25.9530378401683
+FR,0.251695774968927,Fifth quintile,Services,38.7160447864147
+FR,0.251695774968927,Fifth quintile,Housing energy,5.5142522304702
+FR,0.251695774968927,Fifth quintile,Motor fuels and vehicle operation,10.5368026079037
+HR,0.00893012901832312,First quintile,Food products,44.4261694060682
+HR,0.00893012901832312,First quintile,Non-energy industrial goods,14.5413526274193
+HR,0.00893012901832312,First quintile,Services,23.927925120091
+HR,0.00893012901832312,First quintile,Housing energy,13.4663569070916
+HR,0.00893012901832312,First quintile,Motor fuels and vehicle operation,3.63819593894308
+HR,0.00893012901832312,Second quintile,Food products,36.0753530461103
+HR,0.00893012901832312,Second quintile,Non-energy industrial goods,17.638172267437
+HR,0.00893012901832312,Second quintile,Services,28.6040195872074
+HR,0.00893012901832312,Second quintile,Housing energy,10.9465734066096
+HR,0.00893012901832312,Second quintile,Motor fuels and vehicle operation,6.73588169239726
+HR,0.00893012901832312,Third quintile,Food products,29.8964186552956
+HR,0.00893012901832312,Third quintile,Non-energy industrial goods,20.8135877433792
+HR,0.00893012901832312,Third quintile,Services,33.182163809818
+HR,0.00893012901832312,Third quintile,Housing energy,8.69424461753517
+HR,0.00893012901832312,Third quintile,Motor fuels and vehicle operation,7.41358517371543
+HR,0.00893012901832312,Fourth quintile,Food products,26.5201862729995
+HR,0.00893012901832312,Fourth quintile,Non-energy industrial goods,19.8709731945664
+HR,0.00893012901832312,Fourth quintile,Services,36.8952354331168
+HR,0.00893012901832312,Fourth quintile,Housing energy,7.9278458739016
+HR,0.00893012901832312,Fourth quintile,Motor fuels and vehicle operation,8.78575922578241
+HR,0.00893012901832312,Fifth quintile,Food products,23.8165305863741
+HR,0.00893012901832312,Fifth quintile,Non-energy industrial goods,22.8794521692193
+HR,0.00893012901832312,Fifth quintile,Services,37.8007685204822
+HR,0.00893012901832312,Fifth quintile,Housing energy,7.01146584231459
+HR,0.00893012901832312,Fifth quintile,Motor fuels and vehicle operation,8.49178288168434
+IE,0.0181071378873763,First quintile,Food products,28.193403147131
+IE,0.0181071378873763,First quintile,Non-energy industrial goods,17.5701753708654
+IE,0.0181071378873763,First quintile,Services,38.8727927584405
+IE,0.0181071378873763,First quintile,Housing energy,8.07773967496487
+IE,0.0181071378873763,First quintile,Motor fuels and vehicle operation,7.28588904827539
+IE,0.0181071378873763,Second quintile,Food products,26.7182010249394
+IE,0.0181071378873763,Second quintile,Non-energy industrial goods,21.8277074929964
+IE,0.0181071378873763,Second quintile,Services,38.7547737563297
+IE,0.0181071378873763,Second quintile,Housing energy,6.12346503534628
+IE,0.0181071378873763,Second quintile,Motor fuels and vehicle operation,6.57585268994061
+IE,0.0181071378873763,Third quintile,Food products,21.5913087117218
+IE,0.0181071378873763,Third quintile,Non-energy industrial goods,20.3557644251097
+IE,0.0181071378873763,Third quintile,Services,45.9201123622911
+IE,0.0181071378873763,Third quintile,Housing energy,4.74777258425306
+IE,0.0181071378873763,Third quintile,Motor fuels and vehicle operation,7.38504191677735
+IE,0.0181071378873763,Fourth quintile,Food products,18.0660925682318
+IE,0.0181071378873763,Fourth quintile,Non-energy industrial goods,22.6155287523645
+IE,0.0181071378873763,Fourth quintile,Services,47.9603577896284
+IE,0.0181071378873763,Fourth quintile,Housing energy,4.07222359213307
+IE,0.0181071378873763,Fourth quintile,Motor fuels and vehicle operation,7.28579729764297
+IE,0.0181071378873763,Fifth quintile,Food products,15.9026969927142
+IE,0.0181071378873763,Fifth quintile,Non-energy industrial goods,20.9329965436231
+IE,0.0181071378873763,Fifth quintile,Services,53.8773132585082
+IE,0.0181071378873763,Fifth quintile,Housing energy,2.89148658360698
+IE,0.0181071378873763,Fifth quintile,Motor fuels and vehicle operation,6.39550662174249
+LT,0.00780079482785481,First quintile,Food products,36.3855535092508
+LT,0.00780079482785481,First quintile,Non-energy industrial goods,24.2474619394115
+LT,0.00780079482785481,First quintile,Services,20.8890053636784
+LT,0.00780079482785481,First quintile,Housing energy,10.3558705586698
+LT,0.00780079482785481,First quintile,Motor fuels and vehicle operation,8.12210862895755
+LT,0.00780079482785481,Second quintile,Food products,30.0876445215406
+LT,0.00780079482785481,Second quintile,Non-energy industrial goods,28.0643376663226
+LT,0.00780079482785481,Second quintile,Services,23.9188232285933
+LT,0.00780079482785481,Second quintile,Housing energy,8.37031646752007
+LT,0.00780079482785481,Second quintile,Motor fuels and vehicle operation,9.55887811557741
+LT,0.00780079482785481,Third quintile,Food products,28.894881907661
+LT,0.00780079482785481,Third quintile,Non-energy industrial goods,26.3968319803749
+LT,0.00780079482785481,Third quintile,Services,26.3849546827581
+LT,0.00780079482785481,Third quintile,Housing energy,6.68311537371955
+LT,0.00780079482785481,Third quintile,Motor fuels and vehicle operation,11.6402160557418
+LT,0.00780079482785481,Fourth quintile,Food products,28.8703865504454
+LT,0.00780079482785481,Fourth quintile,Non-energy industrial goods,24.1767218660243
+LT,0.00780079482785481,Fourth quintile,Services,28.0739606527181
+LT,0.00780079482785481,Fourth quintile,Housing energy,6.51746568680891
+LT,0.00780079482785481,Fourth quintile,Motor fuels and vehicle operation,12.3614652436161
+LT,0.00780079482785481,Fifth quintile,Food products,23.183178849936
+LT,0.00780079482785481,Fifth quintile,Non-energy industrial goods,28.453927086672
+LT,0.00780079482785481,Fifth quintile,Services,33.6076532607742
+LT,0.00780079482785481,Fifth quintile,Housing energy,4.1774836126983
+LT,0.00780079482785481,Fifth quintile,Motor fuels and vehicle operation,10.5777571902137
+LU,0.00433093388216883,First quintile,Food products,35.3947129625354
+LU,0.00433093388216883,First quintile,Non-energy industrial goods,17.6547006964963
+LU,0.00433093388216883,First quintile,Services,26.9640867427698
+LU,0.00433093388216883,First quintile,Housing energy,5.11526917008275
+LU,0.00433093388216883,First quintile,Motor fuels and vehicle operation,14.8712304298303
+LU,0.00433093388216883,Second quintile,Food products,27.5329304005801
+LU,0.00433093388216883,Second quintile,Non-energy industrial goods,26.2419514398948
+LU,0.00433093388216883,Second quintile,Services,26.9665131123329
+LU,0.00433093388216883,Second quintile,Housing energy,4.00573261350325
+LU,0.00433093388216883,Second quintile,Motor fuels and vehicle operation,15.2528724341912
+LU,0.00433093388216883,Third quintile,Food products,26.8023911421815
+LU,0.00433093388216883,Third quintile,Non-energy industrial goods,23.1443525720957
+LU,0.00433093388216883,Third quintile,Services,32.4077826029328
+LU,0.00433093388216883,Third quintile,Housing energy,3.89388940565478
+LU,0.00433093388216883,Third quintile,Motor fuels and vehicle operation,13.7515842774285
+LU,0.00433093388216883,Fourth quintile,Food products,22.5188739102198
+LU,0.00433093388216883,Fourth quintile,Non-energy industrial goods,25.138333485963
+LU,0.00433093388216883,Fourth quintile,Services,34.6218499312207
+LU,0.00433093388216883,Fourth quintile,Housing energy,4.17850282948694
+LU,0.00433093388216883,Fourth quintile,Motor fuels and vehicle operation,13.542439842589
+LU,0.00433093388216883,Fifth quintile,Food products,20.0942067717851
+LU,0.00433093388216883,Fifth quintile,Non-energy industrial goods,25.6910714449011
+LU,0.00433093388216883,Fifth quintile,Services,38.7327825488121
+LU,0.00433093388216883,Fifth quintile,Housing energy,2.95405004124837
+LU,0.00433093388216883,Fifth quintile,Motor fuels and vehicle operation,12.5278891926765
+LV,0.00378080926929509,First quintile,Food products,46.1590896798297
+LV,0.00378080926929509,First quintile,Non-energy industrial goods,11.7039621513191
+LV,0.00378080926929509,First quintile,Services,19.7198420278096
+LV,0.00378080926929509,First quintile,Housing energy,19.2335531122892
+LV,0.00378080926929509,First quintile,Motor fuels and vehicle operation,3.18355302866878
+LV,0.00378080926929509,Second quintile,Food products,44.0409066798713
+LV,0.00378080926929509,Second quintile,Non-energy industrial goods,11.6028330766562
+LV,0.00378080926929509,Second quintile,Services,23.1265153093193
+LV,0.00378080926929509,Second quintile,Housing energy,14.2966581012164
+LV,0.00378080926929509,Second quintile,Motor fuels and vehicle operation,6.93308683284479
+LV,0.00378080926929509,Third quintile,Food products,39.5731041009495
+LV,0.00378080926929509,Third quintile,Non-energy industrial goods,11.1769120000313
+LV,0.00378080926929509,Third quintile,Services,26.716617703588
+LV,0.00378080926929509,Third quintile,Housing energy,11.8945740412397
+LV,0.00378080926929509,Third quintile,Motor fuels and vehicle operation,10.6387921541286
+LV,0.00378080926929509,Fourth quintile,Food products,39.1523955308121
+LV,0.00378080926929509,Fourth quintile,Non-energy industrial goods,12.227157763491
+LV,0.00378080926929509,Fourth quintile,Services,26.4407861101777
+LV,0.00378080926929509,Fourth quintile,Housing energy,10.2145415047452
+LV,0.00378080926929509,Fourth quintile,Motor fuels and vehicle operation,11.9651190906937
+LV,0.00378080926929509,Fifth quintile,Food products,32.586375881563
+LV,0.00378080926929509,Fifth quintile,Non-energy industrial goods,12.7409564877989
+LV,0.00378080926929509,Fifth quintile,Services,32.4344433969638
+LV,0.00378080926929509,Fifth quintile,Housing energy,8.54132829486811
+LV,0.00378080926929509,Fifth quintile,Motor fuels and vehicle operation,13.6968959389339
+MT,0.00134484483596341,First quintile,Food products,30.58366120577
+MT,0.00134484483596341,First quintile,Non-energy industrial goods,18.2993247579693
+MT,0.00134484483596341,First quintile,Services,42.1575155619944
+MT,0.00134484483596341,First quintile,Housing energy,3.9767554269543
+MT,0.00134484483596341,First quintile,Motor fuels and vehicle operation,4.98274304532195
+MT,0.00134484483596341,Second quintile,Food products,28.6897975540911
+MT,0.00134484483596341,Second quintile,Non-energy industrial goods,19.7900954435981
+MT,0.00134484483596341,Second quintile,Services,41.5756978322945
+MT,0.00134484483596341,Second quintile,Housing energy,3.85284272798389
+MT,0.00134484483596341,Second quintile,Motor fuels and vehicle operation,6.09156643955632
+MT,0.00134484483596341,Third quintile,Food products,23.5292906002944
+MT,0.00134484483596341,Third quintile,Non-energy industrial goods,22.2895257118675
+MT,0.00134484483596341,Third quintile,Services,44.644586407092
+MT,0.00134484483596341,Third quintile,Housing energy,2.9321570231668
+MT,0.00134484483596341,Third quintile,Motor fuels and vehicle operation,6.60444025716961
+MT,0.00134484483596341,Fourth quintile,Food products,20.7072743294248
+MT,0.00134484483596341,Fourth quintile,Non-energy industrial goods,24.3783021712903
+MT,0.00134484483596341,Fourth quintile,Services,45.8352916745898
+MT,0.00134484483596341,Fourth quintile,Housing energy,2.54312262349279
+MT,0.00134484483596341,Fourth quintile,Motor fuels and vehicle operation,6.53600920185095
+MT,0.00134484483596341,Fifth quintile,Food products,17.5254623254257
+MT,0.00134484483596341,Fifth quintile,Non-energy industrial goods,25.5174699741166
+MT,0.00134484483596341,Fifth quintile,Services,47.4877526179114
+MT,0.00134484483596341,Fifth quintile,Housing energy,2.17662132803547
+MT,0.00134484483596341,Fifth quintile,Motor fuels and vehicle operation,7.29269375596332
+NL,0.0648356990120243,First quintile,Food products,27.9922489528097
+NL,0.0648356990120243,First quintile,Non-energy industrial goods,24.9991067608196
+NL,0.0648356990120243,First quintile,Services,32.2825842270791
+NL,0.0648356990120243,First quintile,Housing energy,9.94235856469763
+NL,0.0648356990120243,First quintile,Motor fuels and vehicle operation,4.78370149404917
+NL,0.0648356990120243,Second quintile,Food products,24.2967350840539
+NL,0.0648356990120243,Second quintile,Non-energy industrial goods,26.8377050945003
+NL,0.0648356990120243,Second quintile,Services,32.0862740208791
+NL,0.0648356990120243,Second quintile,Housing energy,9.14738545514669
+NL,0.0648356990120243,Second quintile,Motor fuels and vehicle operation,7.6319003450804
+NL,0.0648356990120243,Third quintile,Food products,22.3192330977786
+NL,0.0648356990120243,Third quintile,Non-energy industrial goods,26.9958689741583
+NL,0.0648356990120243,Third quintile,Services,33.3773727793671
+NL,0.0648356990120243,Third quintile,Housing energy,8.04642628384923
+NL,0.0648356990120243,Third quintile,Motor fuels and vehicle operation,9.26109886494375
+NL,0.0648356990120243,Fourth quintile,Food products,19.9522618177077
+NL,0.0648356990120243,Fourth quintile,Non-energy industrial goods,30.6609741552164
+NL,0.0648356990120243,Fourth quintile,Services,33.1690680806789
+NL,0.0648356990120243,Fourth quintile,Housing energy,7.46146135180362
+NL,0.0648356990120243,Fourth quintile,Motor fuels and vehicle operation,8.75623459464406
+NL,0.0648356990120243,Fifth quintile,Food products,17.8790212824436
+NL,0.0648356990120243,Fifth quintile,Non-energy industrial goods,31.7193916249629
+NL,0.0648356990120243,Fifth quintile,Services,34.3655993590224
+NL,0.0648356990120243,Fifth quintile,Housing energy,6.23421071881502
+NL,0.0648356990120243,Fifth quintile,Motor fuels and vehicle operation,9.80177701497935
+SI,0.00556823887216193,First quintile,Food products,32.6945825360802
+SI,0.00556823887216193,First quintile,Non-energy industrial goods,19.1337867969226
+SI,0.00556823887216193,First quintile,Services,30.098289416439
+SI,0.00556823887216193,First quintile,Housing energy,11.2663993829838
+SI,0.00556823887216193,First quintile,Motor fuels and vehicle operation,6.80694186760169
+SI,0.00556823887216193,Second quintile,Food products,27.4335825270443
+SI,0.00556823887216193,Second quintile,Non-energy industrial goods,23.7762117331859
+SI,0.00556823887216193,Second quintile,Services,30.6670252847133
+SI,0.00556823887216193,Second quintile,Housing energy,9.39839216032595
+SI,0.00556823887216193,Second quintile,Motor fuels and vehicle operation,8.7247882943849
+SI,0.00556823887216193,Third quintile,Food products,23.9103908606166
+SI,0.00556823887216193,Third quintile,Non-energy industrial goods,26.5160109580181
+SI,0.00556823887216193,Third quintile,Services,31.3493466245028
+SI,0.00556823887216193,Third quintile,Housing energy,7.9054766240996
+SI,0.00556823887216193,Third quintile,Motor fuels and vehicle operation,10.3187749333096
+SI,0.00556823887216193,Fourth quintile,Food products,21.4335733171668
+SI,0.00556823887216193,Fourth quintile,Non-energy industrial goods,28.2273764924054
+SI,0.00556823887216193,Fourth quintile,Services,32.8969483148943
+SI,0.00556823887216193,Fourth quintile,Housing energy,6.51651847498184
+SI,0.00556823887216193,Fourth quintile,Motor fuels and vehicle operation,10.9255834000851
+SI,0.00556823887216193,Fifth quintile,Food products,18.6476478115861
+SI,0.00556823887216193,Fifth quintile,Non-energy industrial goods,29.562652299422
+SI,0.00556823887216193,Fifth quintile,Services,35.1061516204424
+SI,0.00556823887216193,Fifth quintile,Housing energy,5.67377506923087
+SI,0.00556823887216193,Fifth quintile,Motor fuels and vehicle operation,11.0097731994802
+SK,0.0107451841840996,First quintile,Food products,32.7781112109416
+SK,0.0107451841840996,First quintile,Non-energy industrial goods,19.8505746674769
+SK,0.0107451841840996,First quintile,Services,27.9749654577046
+SK,0.0107451841840996,First quintile,Housing energy,17.4068197316245
+SK,0.0107451841840996,First quintile,Motor fuels and vehicle operation,1.98952893217248
+SK,0.0107451841840996,Second quintile,Food products,30.4968618652909
+SK,0.0107451841840996,Second quintile,Non-energy industrial goods,24.199117902808
+SK,0.0107451841840996,Second quintile,Services,28.2472903754497
+SK,0.0107451841840996,Second quintile,Housing energy,13.6480470294974
+SK,0.0107451841840996,Second quintile,Motor fuels and vehicle operation,3.4086828270359
+SK,0.0107451841840996,Third quintile,Food products,29.9046300160825
+SK,0.0107451841840996,Third quintile,Non-energy industrial goods,23.6309125790226
+SK,0.0107451841840996,Third quintile,Services,29.8620064096021
+SK,0.0107451841840996,Third quintile,Housing energy,11.8047342397098
+SK,0.0107451841840996,Third quintile,Motor fuels and vehicle operation,4.79771675524804
+SK,0.0107451841840996,Fourth quintile,Food products,28.8547382118803
+SK,0.0107451841840996,Fourth quintile,Non-energy industrial goods,24.7808557037015
+SK,0.0107451841840996,Fourth quintile,Services,30.6017786979957
+SK,0.0107451841840996,Fourth quintile,Housing energy,11.1699978934686
+SK,0.0107451841840996,Fourth quintile,Motor fuels and vehicle operation,4.59262949303128
+SK,0.0107451841840996,Fifth quintile,Food products,28.7920402450162
+SK,0.0107451841840996,Fifth quintile,Non-energy industrial goods,22.6939157809434
+SK,0.0107451841840996,Fifth quintile,Services,33.2278275373031
+SK,0.0107451841840996,Fifth quintile,Housing energy,10.6966668213417
+SK,0.0107451841840996,Fifth quintile,Motor fuels and vehicle operation,4.58954961555875

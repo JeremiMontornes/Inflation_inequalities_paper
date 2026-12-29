@@ -2,26 +2,28 @@
 \label{app:aggregation-bias}
 
 Table~\ref{tab:aggregation-bias-excluding-rents-harmonized} evaluates how product aggregation
-affects the individual P20--P80 inflation range. Household inflation is recomputed at each available
-COICOP digit depth from fixed 2020 HBS baskets and annual expenditure-margin RAS weights. For
-Malta at digit 5, relative-expenditure weights are used because household RAS does not converge.
+affects the individual P20--P80 inflation range. At each available COICOP digit depth,
+we construct the same chained household index and annual inflation rate as in
+equations~\eqref{eq:household-within-year-price-index} and~\eqref{eq:household-inflation-rates},
+using fixed 2020 HBS baskets and annual expenditure-margin RAS weights. An estimate is
+left unavailable if RAS does not converge; we do not substitute another weighting method.
 Actual and imputed rents (HBS 041 and 042) and the corresponding HICP actual-rent component are excluded
 before product aggregation. France, Italy and Spain use the dedicated digit-4 household files;
 Germany is available through digit 3, while the remaining countries use their finest available
 detail. Portugal is excluded because its detailed household expenditure fields are unavailable.
 The resulting sample therefore contains 19 countries and does not require household income.
 
-\paragraph{Inflation and aggregation bias.}
-Let $I^d_{i,y,m}$ denote the chained household index for household $i$ at digit depth $d$.
-Inflation in 2022 is calculated from annual-average indices,
-\begin{equation}
- \pi^d_{i,2022}=100\left(
- \frac{\frac{1}{12}\sum_{m=1}^{12} I^d_{i,2022,m}}
- {\frac{1}{12}\sum_{m=1}^{12} I^d_{i,2021,m}}-1\right).
-\end{equation}
-For each country, $G^d=P_{80}(\pi^d_i)-P_{20}(\pi^d_i)$, where the percentiles use survey weights multiplied by the non-rent expenditure
-matched at digit depth $d$. Aggregation bias is $B^{d,d'}=G^d-G^{d'}$ for $d'>d$; a negative value therefore indicates
-that the finer product classification reveals a wider household-inflation range. Because matched
-coverage can vary with digit depth, the comparison can also reflect changes in product support.
+\paragraph{Aggregation bias.}
+Let $G^d=P_{80}(\pi^{\mathrm{ann},d}_{ic,2022})-P_{20}(\pi^{\mathrm{ann},d}_{ic,2022})$
+be the national range at digit depth $d$. The percentiles use survey weights multiplied by
+matched non-rent expenditure. The reported biases are $G^3-G^2$, $G^4-G^2$, and $G^5-G^2$;
+a positive value means that finer product detail reveals a wider range. The price and weight
+support is fixed from December 2019 through December 2025, as in the main analysis. The
+publication-depth national estimates (D4, or D3 for Germany) are checked against the main
+paper's annual household results. Euro-area columns use the countries for which each depth
+is available; their country samples can therefore differ. Matched product coverage can also
+vary by depth and contribute to the reported differences. In particular, the D4 euro-area
+row excludes Germany, while the main 19-country result includes Germany at D3; the two
+euro-area figures therefore have different country samples.
 
 \input{tables/tab_EU5_aggregation_bias_excluding_rents_harmonized}

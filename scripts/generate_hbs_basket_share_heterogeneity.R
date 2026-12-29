@@ -57,7 +57,7 @@ product_group_from_code <- function(coicop) {
     substr(coicop, 1L, 2L) %chin% c("01", "02"), "Food products",
     startsWith(coicop, "045"), "Housing energy",
     startsWith(coicop, "072"), "Motor fuels and vehicle operation",
-    coicop %chin% non_energy_goods, "Non-energy industrial goods",
+    substr(coicop, 1L, 3L) %chin% non_energy_goods, "Non-energy industrial goods",
     default = "Services"
   )
 }
