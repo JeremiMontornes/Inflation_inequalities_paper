@@ -15,6 +15,14 @@ Austria: electricity price brake
 components and VAT. $\widehat{\rho}=B^{0}/B^{1}=1.433$.
 & Statutory rule on a representative bill; no contract-price, consumption, or billing-date distribution. \tabularnewline
 \addlinespace
+Belgium: household energy VAT cut
+& Temporary reduction in electricity and gas VAT from 21\% to 6\%; the
+no-policy/observed tax factor is $1.21/1.06$.
+& Apply the statutory factor to the affected monthly electricity and gas HICP
+components, allowing for documented coverage.
+& Tax-rate wedge only; social tariffs and the basic energy package are separate
+calibrated measures. \tabularnewline
+\addlinespace
 Germany: electricity and gas price brakes
 & Relief: $S=\alpha Q^{0}\max(p-c,0)$; bill: $B^{1}=F+pQ-S$.
 $\alpha=0.8$; caps: EUR 0.40/kWh (electricity), EUR 0.12/kWh (gas).
@@ -49,6 +57,28 @@ $P^{0}_h=P^{\mathrm{OMIE}}_h+A^{P}_h$; $\rho_h=P^{0}_h/P^{1}_h$.
 & Published wholesale wedge; no recomputation of $Y_d$ or retail exemptions;
 proportional HICP transmission. \tabularnewline
 \addlinespace
+Portugal: Iberian electricity-market adjustment
+& Same Iberian mechanism; Portuguese OMIE hourly market price and consumer and
+producer adjustments from the 15 June 2022 activation.
+& $P^{1}_h=P^{\mathrm{OMIE,PT}}_h+A^{C}_h$;
+$P^{0}_h=P^{\mathrm{OMIE,PT}}_h+A^{P}_h$;
+$\widehat{\rho}_m=\overline{P^{0}}_m/\overline{P^{1}}_m$ uses hour-weighted monthly
+means. Apply this ratio to electricity HICP with full proportional
+transmission ($\lambda=1$).
+& The wholesale ratio does not identify retail pass-through, contract
+exemptions, or billing lags; 100\% transmission is assumed, not empirically
+validated. \tabularnewline
+\addlinespace
+Slovenia: household electricity and gas caps
+& Statutory caps on household supply tariffs; network charges and excise remain
+separate from the capped energy price.
+& Published GEN-I new-contract price $p$ versus cap $c$:
+$\widehat{\rho}=1+(p-c)_{+}(1+\tau)/B^{1}$; $B^{1}$ is a SURS
+full-bill anchor scaled by monthly HICP.
+& Full exposure to one published contract is assumed; the national contract mix
+and billing dates are unknown. Conditional proxy, not an identified national
+no-cap tariff. \tabularnewline
+\addlinespace
 France: gas and electricity tariff shields
 & No reconstructed formula: CRE and Insee publish observed and no-shield
 regulated-tariff paths.
@@ -65,7 +95,7 @@ $A^{C}$ and $A^{P}$: OMIE consumer and producer adjustments. $\widehat{\rho}$ de
 counterfactual-to-observed ratio reconstructed from representative or aggregate inputs; $\rho_h$
 is the corresponding directly observed hourly ratio. The table contrasts
 official rules with the HICP counterfactual transformation. Sources: Austrian Parliament and
-E-Control; Bundesnetzagentur and BMWK; Dutch Government and CBS; ARERA; Spain's Royal Decree-law 10/2022 and
-OMIE; CRE and Insee; authors' calculations.
+E-Control; Belgian VAT legislation; Bundesnetzagentur and BMWK; Dutch Government and CBS; ARERA; Spain's Royal Decree-law 10/2022 and
+OMIE; Portugal's ERSE and OMIE; Slovenian Government, GEN-I and SURS; CRE and Insee; authors' calculations.
 \end{flushleft}
 \end{minipage}

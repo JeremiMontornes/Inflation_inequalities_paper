@@ -30,16 +30,16 @@ if (requireNamespace("pkgload", quietly = TRUE) &&
 } else {
   library(inflationinequality)
 }
-source(file.path(build_root, "scripts", "89_delta_cache_helpers.R"))
+source(file.path(build_root, "scripts", "lib_delta_cache_helpers.R"))
 enable_delta_cache(build_root)
-source(file.path(build_root, "scripts", "87_hbs_micro_objects.R"))
+source(file.path(build_root, "scripts", "lib_hbs_micro_objects.R"))
 enable_HBS_micro(build_root)
-source(file.path(build_root, "scripts", "90_ras_default_helpers.R"))
+source(file.path(build_root, "scripts", "lib_ras_default_helpers.R"))
 use_ras_weighting_by_default()
-source(file.path(build_root, "scripts", "91_custom_ea20_income_helpers.R"))
-source(file.path(build_root, "scripts", "94_hbs_micro_weights.R"))
-source(file.path(build_root, "scripts", "95_hbs_hicp_crosswalk.R"))
-source(file.path(build_root, "scripts", "98_individual_p20_p80_helpers.R"))
+source(file.path(build_root, "scripts", "lib_custom_ea20_income_helpers.R"))
+source(file.path(build_root, "scripts", "lib_hbs_micro_weights.R"))
+source(file.path(build_root, "scripts", "lib_hbs_hicp_crosswalk.R"))
+source(file.path(build_root, "scripts", "lib_individual_p20_p80_helpers.R"))
 
 calibration_year <- 2022L
 percentiles <- c(0.20, 0.50, 0.80)
@@ -211,13 +211,7 @@ plot <- ggplot(plot_data, aes(y = product_group)) +
 figure_base <- file.path(
   paper_root, "fig", "fig_EA19_2022_hbs_basket_share_heterogeneity"
 )
-ggsave(paste0(figure_base, ".pdf"), plot, width = 8.2, height = 4.8, bg = "white")
-if (!identical(Sys.getenv("BUILD_MANUSCRIPT_ONLY"), "true")) {
-  ggsave(
-    paste0(figure_base, ".png"), plot,
-    width = 8.2, height = 4.8, dpi = 300, bg = "white"
-  )
-}
+ggsave(paste0(figure_base, ".png"), plot, width = 8.2, height = 4.8, dpi = 300, bg = "white")
 fwrite(plot_data, paste0(figure_base, "_data.csv"))
 fwrite(country_percentiles, paste0(figure_base, "_country_data.csv"))
-message("Exported: ", figure_base, ".pdf")
+message("Exported: ", figure_base, ".png")
