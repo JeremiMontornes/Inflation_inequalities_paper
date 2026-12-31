@@ -401,11 +401,11 @@ This section documents our findings on the dispersion of household inflation dur
 \subsection{Household-Level Inflation Dispersion}
 
 %#fact 1 a substantial dispersion of inflation eve when inflation is rather low?
-First, we find substantial inflation dispersion across households in the euro area over the 2021-2025 period. On average, the difference between the first and fifth quintiles (P80-P20) of the household inflation distribution amounts to 2.7 percentage points, while the gap between the first and tenth deciles (P90-P10) averages 4.5 percentage points.\footnote{Since the composition of the distribution changes from one month to the next depending on relative price changes across products, a given percentile does not generally correspond to the same household over time. Thus, the interdecile and interquintile ranges capture the cross-sectional dispersion of household inflation rates within each month rather than changes in inflation experienced by a fixed set of households. }
+First, we find substantial inflation dispersion across households in the euro area. Table~\ref{tab:country-heterogeneity-cumulative-gap} reports P80--P20 ranges of annual household inflation of 1.7 percentage points in 2021, 4.2 points in 2022, and 2.4 points in 2023. These annual rates compare annual-average household price indices with the preceding year.
 %\footnote{Although the underlying household sample is fixed, the households located at each national cutoff can change from month to month. The bands . Moreover, unlike the transaction data used by \citet{kaplan2017inflation}, our data do not capture differences in prices paid by households for the same product within a country.} 
 
 %fact #2 inflation dispersion moves with inflation
-Figure~\ref{fig:hbs_monthly_inflation_percentiles} shows how this dispersion develops month by month alongside country-weighted national means and the wider P90--P10 range from January 2021 to December 2025. We find that the inflation dispersion indicators move closely with inflation over the 2021-2025 period. The monthly P80--P20 range averages 4.5 percentage points in 2022. It peaks at 5.5 points in October 2022, when mean inflation reaches 11.3\%. In that month, the weighted national P10 and P90 cutoffs are 7.1\% and 16.2\%, respectively. The positive association between aggregate inflation and inflation dispersion reflects the large relative price shocks to gasoline and food experienced in 2022-2023, which affected households unevenly because of differences in consumption baskets. In 2024-2025, the dispersion is much smaller and the interquintile range averages 1.8 percentage points.
+Figure~\ref{fig:hbs_monthly_inflation_percentiles} shows the separate monthly year-on-year inflation distributions, including the P80--P20 and wider P90--P10 ranges, from January 2021 to December 2025. The monthly P80--P20 range peaks at 5.5 percentage points in October 2022, when mean inflation reaches 11.3\%. In that month, the weighted national P10 and P90 cutoffs are 7.1\% and 16.2\%, respectively. The monthly ranges summarize cross-sectional dispersion at each date, while the annual figures in Table~\ref{tab:country-heterogeneity-cumulative-gap} use changes in annual-average indices. The positive association between aggregate inflation and inflation dispersion reflects the large relative price shocks to gasoline and food experienced in 2022--2023, which affected households unevenly because of differences in consumption baskets. Monthly dispersion is much smaller in 2024--2025.\footnote{Since the composition of the distribution changes from one month to the next depending on relative price changes across products, a given percentile does not generally correspond to the same household over time. Thus, the monthly interdecile and interquintile ranges capture cross-sectional dispersion rather than changes in inflation experienced by a fixed set of households.}
  
 %Euro area results indicate small or large differences across categories. We also examine product contributions to inflation inequalities.
 
@@ -617,8 +617,8 @@ For regulated-price shields and caps, we use an external reference path where av
 Country-specific reference paths or policy wedges are available for Austria, Germany, the Netherlands,
 Italy, Spain, France, Portugal, and Slovenia (Appendix
 Table~\ref{tab:tariff-shield-formula-comparison}). France uses published no-shield tariff paths;
-Austria applies its statutory electricity-brake formula to monthly E-Control prices; and Italy derives
-a period-specific aggregate wedge from ARERA (Autorità di Regolazione per Energia Reti e Ambiente) social-bonus funding and domestic energy expenditure. The remaining country-specific ratios use official program rules or administrative settlement data. For Dutch electricity and gas price caps, published bill and support information determines the counterfactual ratio. When both bills are reported, as for district heating, we use $\widehat{\rho}_k=B_k^{0}/B_k^{1}$, where $B_k^{0}$ is the no-policy bill.
+Austria applies its statutory electricity-brake formula to monthly E-Control prices through June 2024, then uses a cross-country proxy for July--December 2024; and Italy derives
+a period-specific aggregate wedge from ARERA (Autorità di Regolazione per Energia Reti e Ambiente) social-bonus funding and domestic energy expenditure. The remaining country-specific ratios use official program rules, administrative settlement data, or explicitly calibrated proxies. For Dutch electricity and gas price caps, published bill and support information determines the counterfactual ratio. When both bills are reported, as for district heating, we use $\widehat{\rho}_k=B_k^{0}/B_k^{1}$, where $B_k^{0}$ is the no-policy bill.
 
 %For administered-price measure $k$, let $R^{\mathrm{ref}}_{k,t}$ denote the available
 %reference-to-observed tariff ratio. We allow incomplete transmission to the HICP component through
@@ -711,7 +711,7 @@ Sources: Eurostat HICP; Bruegel energy-policy dataset; authors' calculations.}
 
 Price-reducing fiscal interventions also affected the distribution of household inflation.  Figure~\ref{fig:ea-household-policy-dispersion} plots the evolution of the P20--P80 range of the household inflation distribution under the observed policy regime and the corresponding no-policy counterfactual. We find that,  without the price-reducing policies,  the inflation dispersion would have been larger between 2022 and 2024.\footnote{This pattern is consistent with micro-simulation evidence that the European fiscal response reduced distributional losses, although broad price policies were less targeted than income support \citep{amores2025inflation}.}
 
-The monthly P20--P80 range averages 4.52 points in 2022, compared with 5.91 points without the policies, a reduction of 1.39 points calculated before rounding. This statistic averages the P20--P80 ranges calculated in each month. Table~\ref{tab:ea20-policy-category-contributions} instead calculates the range from each household's annual inflation rate.
+The monthly P20--P80 range averages 4.5 points in 2022, compared with 5.9 points without the policies, a reduction of 1.4 points. This statistic averages the P20--P80 ranges calculated in each month. Table~\ref{tab:ea20-policy-category-contributions} instead calculates the range from each household's annual inflation rate.
 In 2023, price-reducing policies continued to reduce our inflation dispersion measures by 0.7 pp. The counterfactual range remains positive through 2024. This persistent positive gap between counterfactual and observed dispersion following the removal of price-reducing policies can be explained by the fact that such policies dampen relative price movements not only during the inflation surge, but also during the subsequent disinflation phase. In particular, they limit the extent of price declines when the energy shock fades. As a result, these policies compress the distribution of inflation rates in both periods, leading to lower observed dispersion during the inflationary upswing as well as during the disinflationary adjustment.
 
 %The monthly series shows when this compression emerged: the counterfactual range moves above the observed range as support expands in 2022 and remains generally wider through 2024 because of policy timing and inflation base effects; the two series converge in 2025.
@@ -1112,22 +1112,17 @@ sums to one within $10^{-7}$.
 \enlargethispage{2\baselineskip}
 
 Figure~\ref{fig:fr-validation-rate} checks the internal aggregation against Eurostat on matching
-French non-rent coverage. Figure~\ref{fig:fr-decile-published-recalculated} provides an external
-comparison with INSEE's published inflation by standard-of-living decile.
+French non-rent coverage.
 
 \begin{figure}[H]
 \centering
 \caption{France: micro aggregate and Eurostat excluding rents (year on year, in \%)}
 \label{fig:fr-validation-rate}
 \includegraphics[width=0.92\textwidth,height=0.27\textheight,keepaspectratio]{fig/fig_FR_micro_macro_ex_rents_validation.png}
-\captionsetup{font=scriptsize,format=hang,singlelinecheck=false,justification=justified}
-\caption*{Notes: Identical country, time, and non-rent coverage. Gray bars show the micro aggregate minus Eurostat, in percentage points.\\
-Sources: HBS microdata, Eurostat HICP, authors' calculations.}
 \end{figure}
 
-The micro aggregate differs from the Eurostat benchmark by less than 0.1 percentage point on
-average. This agreement partly reflects RAS calibration and does not validate household
-heterogeneity or policy counterfactuals.
+Figure~\ref{fig:fr-decile-published-recalculated} provides an external
+comparison with INSEE's published inflation by standard-of-living decile.
 
 \clearpage
 
@@ -1148,7 +1143,7 @@ Sources: INSEE, Eurostat, authors' calculations.}
 \label{sec:app-italy-hbs}
 
 \begingroup
-This appendix explains the construction of Italy's income-group indices. The Italian files provide
+This appendix explains the construction of Italy's income-group indices. The Istat files provide
 the expenditure vectors needed for household-level indices, so Italy enters the individual
 P20--P80 distributions without an income filter. They do not provide comparable income jointly with
 those household expenditure vectors. Italy therefore remains excluded from household-level
