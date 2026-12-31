@@ -1,0 +1,9 @@
+Active graphic references: 37; missing: 0; non-PNG: 0
+LaTeX errors: 0
+Overfull hbox: 0; overfull vbox: 1
+Underfull hbox: 30; underfull vbox: 0
+LaTeX warnings: 0
+2022 annual-average inflation: observed=9.033659; no-policy=10.701068; observed-minus-no-policy=-1.667409 pp
+2023 annual-average inflation: observed=5.661905; no-policy=6.258231; observed-minus-no-policy=-0.596326 pp
+Last build manifest: ok=2, skipped=36
+Current failed-country export rows: 0
